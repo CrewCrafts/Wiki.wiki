@@ -1,0 +1,1 @@
+Bienvenido jugador, en esta wiki podras encontrar todo sobre el servidor de CrewCrafts
