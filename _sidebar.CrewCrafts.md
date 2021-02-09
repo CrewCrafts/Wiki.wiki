@@ -8,9 +8,9 @@
 
 **Razas y Rangos**
 
-•[Humanos/as](https://github.com/CrewCrafts/Wiki/wiki/Humanos-as)
-•[Elfos](https://github.com/CrewCrafts/Wiki/wiki/Elfos)
-•[Orcos](https://github.com/CrewCrafts/Wiki/wiki/Orcos)
+* [Humanos/as](https://github.com/CrewCrafts/Wiki/wiki/Humanos-as)
+* [Elfos](https://github.com/CrewCrafts/Wiki/wiki/Elfos)
+* [Orcos](https://github.com/CrewCrafts/Wiki/wiki/Orcos)
 
 **Mecanicas**
 
