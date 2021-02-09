@@ -1,19 +1,34 @@
 **CrewCrafts**
 
 **Iniciando en el servidor**
-
 * [Primer inicio](https://github.com/CrewCrafts/Wiki/wiki/Primer-inicio)
 * [¿Como funciona la economía?](https://github.com/CrewCrafts/Wiki/wiki/¿Como-funciona-la-economía%3F)
 * [Prohibiciones](https://github.com/CrewCrafts/Wiki/wiki/Prohibiciones)
 
 **Razas y Rangos**
-
 * [Humanos/as](https://github.com/CrewCrafts/Wiki/wiki/Humanos-as)
 * [Elfos](https://github.com/CrewCrafts/Wiki/wiki/Elfos)
 * [Orcos](https://github.com/CrewCrafts/Wiki/wiki/Orcos)
 
 **Mecanicas**
+* [Nexos] (https://github.com/CrewCrafts/Wiki/wiki/Nexos)
+* [Maquinarias] (https://github.com/CrewCrafts/Wiki/wiki/Maquinarias)
+* [Sed] (https://github.com/CrewCrafts/Wiki/wiki/Sed)
 
 **Items especiales**
+* Armaduras
+* [Acero] (https://github.com/CrewCrafts/Wiki/wiki/Armadura-de-Acero)
+* [Esquelto] (https://github.com/CrewCrafts/Wiki/wiki/Armadura-de-Esqueleto)
+
+* Espadas
+* [Acero] (https://github.com/CrewCrafts/Wiki/wiki/Espada-de-Acero) 
+
+* Picos
+* [Hueso] (https://github.com/CrewCrafts/Wiki/wiki/Pico-de-Hueso)
+
+* Hachas
+* [Acero](https://github.com/CrewCrafts/Wiki/wiki/Hacha-de-Acero)
 
 **Habilidades**
+* [¿Que son las habilidades?](https://github.com/CrewCrafts/Wiki/wiki/¿Que-son-las-habilidades%3F)
+* [¿Como se suben de nivel?](https://github.com/CrewCrafts/Wiki/wiki/¿Como-se-suben-de-nivel%3F)
