@@ -11,22 +11,22 @@
 * [Orcos](https://github.com/CrewCrafts/Wiki/wiki/Orcos)
 
 **Mecanicas**
-* [Nexos] (https://github.com/CrewCrafts/Wiki/wiki/Nexos)
-* [Maquinarias] (https://github.com/CrewCrafts/Wiki/wiki/Maquinarias)
-* [Sed] (https://github.com/CrewCrafts/Wiki/wiki/Sed)
+* [Nexos](https://github.com/CrewCrafts/Wiki/wiki/Nexos)
+* [Maquinarias](https://github.com/CrewCrafts/Wiki/wiki/Maquinarias)
+* [Sed](https://github.com/CrewCrafts/Wiki/wiki/Sed)
 
 **Items especiales**
-* Armaduras
-* [Acero] (https://github.com/CrewCrafts/Wiki/wiki/Armadura-de-Acero)
-* [Esquelto] (https://github.com/CrewCrafts/Wiki/wiki/Armadura-de-Esqueleto)
+ Armaduras
+* [Acero](https://github.com/CrewCrafts/Wiki/wiki/Armadura-de-Acero)
+* [Esquelto](https://github.com/CrewCrafts/Wiki/wiki/Armadura-de-Esqueleto)
 
-* Espadas
-* [Acero] (https://github.com/CrewCrafts/Wiki/wiki/Espada-de-Acero) 
+ Espadas
+* [Acero](https://github.com/CrewCrafts/Wiki/wiki/Espada-de-Acero) 
 
-* Picos
-* [Hueso] (https://github.com/CrewCrafts/Wiki/wiki/Pico-de-Hueso)
+ Picos
+* [Hueso](https://github.com/CrewCrafts/Wiki/wiki/Pico-de-Hueso)
 
-* Hachas
+ Hachas
 * [Acero](https://github.com/CrewCrafts/Wiki/wiki/Hacha-de-Acero)
 
 **Habilidades**
