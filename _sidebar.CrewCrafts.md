@@ -16,6 +16,7 @@
 * [Sed](https://github.com/CrewCrafts/Wiki/wiki/Sed)
 
 **Items especiales**
+
  Armaduras
 * [Acero](https://github.com/CrewCrafts/Wiki/wiki/Armadura-de-Acero)
 * [Esquelto](https://github.com/CrewCrafts/Wiki/wiki/Armadura-de-Esqueleto)
