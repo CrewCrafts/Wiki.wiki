@@ -1,5 +1,5 @@
 **CrewCrafts**
-![a](https://ibb.co/Dkk37HN)
+![](http://imgfz.com/i/MDB9WsX.png)
 
 **Iniciando en el servidor**
 * [Primer inicio](https://github.com/CrewCrafts/Wiki/wiki/Primer-inicio)
