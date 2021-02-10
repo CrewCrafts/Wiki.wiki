@@ -17,17 +17,17 @@
 
 **Items especiales**
 
->  Armaduras
->  [Acero](https://github.com/CrewCrafts/Wiki/wiki/Armadura-de-Acero)
->  [Esquelto](https://github.com/CrewCrafts/Wiki/wiki/Armadura-de-Esqueleto)
+> Armaduras
+> * [Acero](https://github.com/CrewCrafts/Wiki/wiki/Armadura-de-Acero)
+> * [Esquelto](https://github.com/CrewCrafts/Wiki/wiki/Armadura-de-Esqueleto)
 
->  Espadas
+> Espadas
 > * [Acero](https://github.com/CrewCrafts/Wiki/wiki/Espada-de-Acero) 
 
->  Picos
+> Picos
 > * [Hueso](https://github.com/CrewCrafts/Wiki/wiki/Pico-de-Hueso)
 
->  Hachas
+> Hachas
 > * [Acero](https://github.com/CrewCrafts/Wiki/wiki/Hacha-de-Acero)
 
 **Crafteos**
