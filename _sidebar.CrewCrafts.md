@@ -30,6 +30,12 @@
  Hachas
 * [Acero](https://github.com/CrewCrafts/Wiki/wiki/Hacha-de-Acero)
 
+**Crafteos**
+* [Herramientas](https://github.com/CrewCrafts/Wiki/wiki/Herramientas)
+
+**Contenedores**
+* [Altos Hornos](https://github.com/CrewCrafts/Wiki/wiki/Altos-Hornos)
+
 **Habilidades**
 * [¿Que son las habilidades?](https://github.com/CrewCrafts/Wiki/wiki/¿Que-son-las-habilidades%3F)
 * [¿Como se suben de nivel?](https://github.com/CrewCrafts/Wiki/wiki/¿Como-se-suben-de-nivel%3F)
