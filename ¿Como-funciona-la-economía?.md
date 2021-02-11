@@ -5,6 +5,7 @@ La economía funciona mediante items específicos, estos son:
 ![Rubies](http://imgfz.com/i/1tFu4By.png) Rubies
 ![Crewnitas](http://imgfz.com/i/E3esOWz.png) Crewnitas
 
+Con estos items podrás comprar en las tiendas del spawn y comercializar con otros jugadores. A continuación podrán ver la obtención de cada uno de estos:
 
 ![Moneda de Plata](http://imgfz.com/i/wdm2HYK.png) **Moneda de Plata**
 
