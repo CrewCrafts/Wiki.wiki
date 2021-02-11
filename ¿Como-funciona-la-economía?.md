@@ -6,4 +6,21 @@ La economía funciona mediante items específicos, estos son:
 ![Crewnitas](http://imgfz.com/i/E3esOWz.png) Crewnitas
 
 
-Estos materiales
+![Moneda de Plata](http://imgfz.com/i/wdm2HYK.png) **Moneda de Plata**
+
+Su obtención es mediante la venta de objetos, matando enemigos hostiles y minando bloques de ore de Hierro.
+
+
+![Moneda de Oro](http://imgfz.com/i/XmxESF8.png) **Monedad de Oro**
+
+Su obtención es mediante la venta de objetos, matando enemigos hostiles y minando bloques de ore de Oro
+
+
+![Rubies](http://imgfz.com/i/1tFu4By.png) **Rubies**
+
+Se obtiene minando bloques de ore de Redstone y bloques de ore de Diamante
+
+
+![Crewnitas](http://imgfz.com/i/E3esOWz.png) **Crewnitas**
+
+La unica forma de obtener las Crewnitas es mediante el canje en el banco del Spawn.
