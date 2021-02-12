@@ -17,7 +17,7 @@ Su obtención es mediante la venta de objetos, matando enemigos hostiles y minan
 Su obtención es mediante la venta de objetos, matando enemigos hostiles y minando bloques de ore de Oro
 
 
-![Rubies]https://i.ibb.co/z2rqq0H/rubi.png) **Rubies**
+![Rubies](https://i.ibb.co/z2rqq0H/rubi.png) **Rubies**
 
 Se obtiene minando bloques de ore de Redstone y bloques de ore de Diamante
 
