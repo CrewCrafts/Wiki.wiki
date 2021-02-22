@@ -16,6 +16,10 @@
 * [Nexos](https://github.com/CrewCrafts/Wiki/wiki/Nexos)
 * [Maquinarias](https://github.com/CrewCrafts/Wiki/wiki/Maquinarias)
 * [Sed](https://github.com/CrewCrafts/Wiki/wiki/Sed)
+* [Promoción a Plata](https://github.com/CrewCrafts/Wiki/wiki/Promoción-a-Plata)
+* [Promoción a Oro](https://github.com/CrewCrafts/Wiki/wiki/Promoción-a-Oro)
+* [Promoción a Platino](https://github.com/CrewCrafts/Wiki/wiki/Promoción-a-Platino)
+* [Promoción a Diamante]()
 
 **Items especiales**
 
