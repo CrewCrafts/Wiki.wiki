@@ -1,1 +1,1 @@
-A
+Debes de estar atento a la hora de jugar dentro del servidor, ya que la mecánica de sed podrá hacerte perder la vida. Debes estar atento a tu barra lateral para saber tu porcentaje de sed. Al llegar a 0 iras muriendo lentamente. Estar en biomas calurosos provocara que la sed baje mas rápido. 
