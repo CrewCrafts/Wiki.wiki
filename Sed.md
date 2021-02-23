@@ -12,3 +12,5 @@ Tambien hay mas bebidas con diferentes efectos en el bar del spawn del servidor:
 ![Licuado frutilla](https://i.ibb.co/C9DSZj3/image.png") Precio 24 monedas de plata
 ![Licuado banana](https://i.ibb.co/C9DSZj3/image.png) Precio 24 monedas de plata
 ![Licuado frambuesa](https://i.ibb.co/hHfBx2Q/image.png) Precio 24 monedas de plata
+![Vino](https://i.ibb.co/vPf3NJp/imagen-2021-02-23-190621.png) Precio 48 monedas de plata
+![Cafe](https://i.ibb.co/ScnWhnS/image.png) Precio 8 monedas de plata y 1 moneda de oro
