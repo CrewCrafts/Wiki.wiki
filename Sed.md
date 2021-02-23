@@ -8,4 +8,5 @@ Puedes recuperar la sed consumiendo ciertos items:
 
 Tambien hay mas bebidas con diferentes efectos en el bar del spawn del servidor:
 
-![Cerveza](https://i.ibb.co/JQKx4Xg/imagen-2021-02-23-185741.png) Precio: 16 ![moneda de plata](https://i.ibb.co/ZY5pY5j/monedaplata.png)
+![Cerveza](https://i.ibb.co/JQKx4Xg/imagen-2021-02-23-185741.png) Precio: 16 monedas de plata
+![Licuado frutilla](https://i.ibb.co/1bfCV6S/imagen-2021-02-23-185948.png) Precio 24 monedas de plata
