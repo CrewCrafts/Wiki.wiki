@@ -21,4 +21,4 @@ Asi luce un alto horno:
 
 ***
 
-50% de probabilidad de obtener un lingote de acero en 2 slots de salida
+Los lingotes de acero salen en 2 slots pero tienen 50% de obtenerse o no.
