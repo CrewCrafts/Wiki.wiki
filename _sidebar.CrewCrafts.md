@@ -19,7 +19,7 @@
 * [Promoción a Plata](https://github.com/CrewCrafts/Wiki/wiki/Promoción-a-Plata)
 * [Promoción a Oro](https://github.com/CrewCrafts/Wiki/wiki/Promoción-a-Oro)
 * [Promoción a Platino](https://github.com/CrewCrafts/Wiki/wiki/Promoción-a-Platino)
-* [Promoción a Diamante]()
+* [Promoción a Diamante](https://github.com/CrewCrafts/Wiki/wiki/Promoción-a-Diamante)
 
 **Items especiales**
 
