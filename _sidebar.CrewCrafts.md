@@ -5,7 +5,7 @@
 **Iniciando en el servidor**
 * [Primer inicio](https://github.com/CrewCrafts/Wiki/wiki/Primer-inicio)
 * [¿Como funciona la economía?](https://github.com/CrewCrafts/Wiki/wiki/¿Como-funciona-la-economía%3F)
-* [Prohibiciones](https://github.com/CrewCrafts/Wiki/wiki/Prohibiciones)
+* [Lo que debes saber](https://github.com/CrewCrafts/Wiki/wiki/Lo-que-debes-saber)
 
 **Razas y Rangos**
 * [Humanos/as](https://github.com/CrewCrafts/Wiki/wiki/Humanos-as)
