@@ -14,6 +14,9 @@ Recetas:
 ***
 
 ![Lingote de acero](https://i.ibb.co/jhXsG0s/acero-lingote.png) Lingote de acero
+
+***
+
 ![Lingote de acero crafteo](https://i.ibb.co/jJ45GwM/image.png)
 
 ***
