@@ -2,7 +2,7 @@
 
 
 
-A si luce un alto horno:
+Así luce un alto horno:
 ***
 
 ![Alto horno](https://i.ibb.co/HCB9y3Q/image.png)
