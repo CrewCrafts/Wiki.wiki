@@ -9,7 +9,7 @@ Asi luce un alto horno:
 
 ***
 
-Recetas:
+### Recetas:
 
 ***
 
