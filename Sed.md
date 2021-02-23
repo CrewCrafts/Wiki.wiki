@@ -3,5 +3,4 @@ Debes de estar atento a la hora de jugar dentro del servidor, ya que la mecánic
 
 Puedes recuperar la sed consumiendo ciertos items:
 
-![agua pura crafteo](https://i.ibb.co/48dNXrp/imagen-2021-02-23-184643.png) 
-![agua pura](https://i.ibb.co/pyDy3TW/imagen-2021-02-23-184849.png)
+![agua pura](https://i.ibb.co/Y2cLxhV/imagen-2021-02-23-185148.png) 
