@@ -1,4 +1,4 @@
-# Un alto horno es un contenedor donde puedes fundir items para obtener otros, se utiliza lava como combustible y se pueden cargar 2 slots de combustible, # tiene 6 slots de entrada (items a fundir) y 4 slots de salida (Item resultado de la fundición).
+###  Un alto horno es un contenedor donde puedes fundir items para obtener otros, se utiliza lava como combustible y se pueden cargar 2 slots de combustible, ### tiene 6 slots de entrada (items a fundir) y 4 slots de salida (Item resultado de la fundición).
 
 Para acceder a el tienes que golpear un horno normal estando agachado (shift).
 
