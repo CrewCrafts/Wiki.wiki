@@ -3,9 +3,19 @@ Un alto horno es un contenedor donde puedes fundir items para obtener otros, se 
 Para acceder a el tienes que golpear un horno normal estando agachado (shift).
 
 Asi luce un alto horno:
+***
+
 ![Alto horno](https://i.ibb.co/HCB9y3Q/image.png)
+
+***
 
 Recetas:
 
+***
+
 ![Lingote de acero](https://i.ibb.co/jhXsG0s/acero-lingote.png) Lingote de acero
 ![Lingote de acero crafteo](https://i.ibb.co/jJ45GwM/image.png)
+
+***
+
+50% de probabilidad de obtener un lingote de acero en 2 slots de salida
