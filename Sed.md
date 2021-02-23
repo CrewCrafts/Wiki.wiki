@@ -4,3 +4,8 @@ Debes de estar atento a la hora de jugar dentro del servidor, ya que la mecánic
 Puedes recuperar la sed consumiendo ciertos items:
 
 ![agua pura](https://i.ibb.co/Y2cLxhV/imagen-2021-02-23-185148.png) 
+![Agua purificada](https://i.ibb.co/p4Z2wdR/imagen-2021-02-23-185343.png)
+
+Tambien hay mas bebidas con diferentes efectos en el bar del spawn del servidor:
+
+![Cerveza](https://i.ibb.co/JQKx4Xg/imagen-2021-02-23-185741.png) Precio: 16 ![moneda de plata](https://i.ibb.co/ZY5pY5j/monedaplata.png)
