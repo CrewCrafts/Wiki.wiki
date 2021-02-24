@@ -1,4 +1,4 @@
-Dentro de la raza **Orcos** podrás encontrar las siguientes razas y sus requisitos:
+Dentro de la raza **Orcos** podrás encontrar las siguientes rangos y sus requisitos:
 
 > **Stormreader I**
 - Rango Inicial
