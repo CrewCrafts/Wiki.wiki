@@ -1,4 +1,4 @@
-Dentro de la raza **Humanos** podrás encontrar las siguientes razas y sus requisitos:
+Dentro de la raza **Humanos** podrás encontrar las siguientes rangos y sus requisitos:
 
 > **Siervo I | Sierva I**
 - Rango Inicial
