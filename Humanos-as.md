@@ -1,7 +1,7 @@
 Dentro de la raza **Humanos** podrás encontrar las siguientes razas y sus requisitos:
 
 > **Siervo I | Sierva I**
-* Rango Inicial
+- Rango Inicial
 
 > **Siervo II | Sierva II**
 - Romper 1000 bloques.
