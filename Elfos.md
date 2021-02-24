@@ -1,7 +1,7 @@
 Dentro de la raza **Elfos** podrás encontrar las siguientes razas y sus requisitos:
 
 > **Sindar I**
--Rango Inicial
+- Rango Inicial
 
 > **Sindar II**
 - Romper 1000 bloques.
