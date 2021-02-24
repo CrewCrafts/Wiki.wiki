@@ -22,9 +22,9 @@ Su obtención es mediante la venta de objetos, matando enemigos hostiles y minan
 
 > ![Rubies](https://i.ibb.co/z2rqq0H/rubi.png) **Rubies**
 
-Se obtiene minando bloques de ore de Redstone y bloques de ore de Diamante
+Se obtiene minando bloques de ore de Redstone y bloques de ore de Diamante, además también puede obtenerse con el Herrero.
 
 
 > ![Crewnitas](https://i.ibb.co/TPWFyNt/crewnita.png) **Crewnitas**
 
-La unica forma de obtener las Crewnitas es mediante el canje en el banco del Spawn.
+Se pueden obtener comerciando con el Herrero o canjeando en el banco.
