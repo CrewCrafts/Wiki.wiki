@@ -1,4 +1,4 @@
-Dentro de la raza **Elfos** podrás encontrar las siguientes razas y sus requisitos:
+Dentro de la raza **Elfos** podrás encontrar las siguientes rangos y sus requisitos:
 
 > **Sindar I**
 - Rango Inicial
