@@ -1,6 +1,6 @@
 > Al entrar por primera vez debes de registrarte en el servidor
 
-![Registro.png](https://i.postimg.cc/MZ9vb0LD/Registro.png)](https://postimg.cc/nMQFnmpj)
+![Registro.png](https://i.postimg.cc/MZ9vb0LD/Registro.png)
 Para registrarte correctamente debes de abrir el chat y colocar /register <Contraseña> <Contraseña> 
 Ejemplo: /register ejemplo123! ejemplo123!
 
