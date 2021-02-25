@@ -13,6 +13,7 @@ Ejemplo: /register ejemplo123! ejemplo123!
 
 
 > Una vez estés registrado debes de dirigirte al npc que se encuentra allí.
+
 ![Screenshot-2.png](https://i.postimg.cc/WbKmScyX/Screenshot-2.png)
 Al encontrar el NPC debes de dar click derecho y te llevara automáticamente al spawn del servidor.
 
