@@ -62,6 +62,5 @@ Debes de dar click derecho para desplegar el menu de informacion de cada raza.
 
 ![Screenshot-8.png](https://i.postimg.cc/rpGS80wP/Screenshot-8.png)
 
-
-Una vez te registres en el servidor al entrar por primera vez necesitaras acercarte hasta el NPC que te llevara al servidor, al hacerle click derecho aparecerás en el Spawn de Survival. Una vez allí debes dirigirte hacia el **Ayuntamiento** para poder elegir tu raza, _elige bien ya que no podrás cambiarla!_. Hecho esto, podrás dirigirte a los portales de tu correspondiente mundo. En este Spawn tendrás la opción de realizar todo tipo de acciones, tanto, comprar y vender, realizar las promociones de rango, encantar, etc. 
+Dentro de este menú podrás ver las estadisticas de la raza, sus beneficios, sus rangos y como subir. Para seleccionarla debes de dar click al botón verde, elige bien ya que solo puedes seleccionar raza una vez. Para viajar al mundo de esta raza debes de dar click al mundo que aparece en el menú.
 
