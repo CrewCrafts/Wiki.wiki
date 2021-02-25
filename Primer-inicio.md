@@ -30,10 +30,29 @@ Al encontrar el NPC debes de dar click derecho y te llevara automáticamente al 
 > Utilizamos el comando **/nav** y nos abrirá el siguiente menú.
 
 ![Screenshot-4.png](https://i.postimg.cc/50x8j4HN/Screenshot-4.png)
+Dentro de este menu podras encontrar teletransportes a muchos lugares, es importante leerlos todos para conocer mas sobre el servidor.
+
+
+***
+
+> Seleccionamos el "Ayuntamiento"
+
 ![Screenshot-5.png](https://i.postimg.cc/Dz3rkdnG/Screenshot-5.png)
+
+
+***
+
+> Una vez en el Ayuntamiento debemos ingresar.
+
 ![Screenshot-6.png](https://i.postimg.cc/7hRzBSKf/Screenshot-6.png)
+
+
+***
+
+
 ![Screenshot-7.png](https://i.postimg.cc/fLBm9GX7/Screenshot-7.png)
 ![Screenshot-8.png](https://i.postimg.cc/rpGS80wP/Screenshot-8.png)
 
 
 Una vez te registres en el servidor al entrar por primera vez necesitaras acercarte hasta el NPC que te llevara al servidor, al hacerle click derecho aparecerás en el Spawn de Survival. Una vez allí debes dirigirte hacia el **Ayuntamiento** para poder elegir tu raza, _elige bien ya que no podrás cambiarla!_. Hecho esto, podrás dirigirte a los portales de tu correspondiente mundo. En este Spawn tendrás la opción de realizar todo tipo de acciones, tanto, comprar y vender, realizar las promociones de rango, encantar, etc. 
+
