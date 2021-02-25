@@ -6,6 +6,8 @@ Para registrarte correctamente debes de abrir el chat y colocar /register <Contr
 Ejemplo: /register ejemplo123! ejemplo123!
 
 
+***
+
 
 > Una vez estés registrado debes de dirigirte al npc que se encuentra allí.
 ![Screenshot-2.png](https://i.postimg.cc/WbKmScyX/Screenshot-2.png)
