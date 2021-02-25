@@ -17,7 +17,18 @@ Ejemplo: /register ejemplo123! ejemplo123!
 ![Screenshot-2.png](https://i.postimg.cc/WbKmScyX/Screenshot-2.png)
 Al encontrar el NPC debes de dar click derecho y te llevara automáticamente al spawn del servidor.
 
+
+***
+
+> Una vez en el spawn es importante leer las recomendaciones.
+
 ![Screenshot-3.png](https://i.postimg.cc/brrbHmH7/Screenshot-3.png)
+
+
+***
+
+> Utilizamos el comando **/nav** y nos abrirá el siguiente menú.
+
 ![Screenshot-4.png](https://i.postimg.cc/50x8j4HN/Screenshot-4.png)
 ![Screenshot-5.png](https://i.postimg.cc/Dz3rkdnG/Screenshot-5.png)
 ![Screenshot-6.png](https://i.postimg.cc/7hRzBSKf/Screenshot-6.png)
