@@ -24,6 +24,7 @@ Al encontrar el NPC debes de dar click derecho y te llevara automáticamente al 
 
 ![Screenshot-3.png](https://i.postimg.cc/brrbHmH7/Screenshot-3.png)
 
+Dentro de este spawn podrás encontrar tiendas, formas de encantar, información útil, forma de ascender de divisiones y mas, investígalo bien!
 
 ***
 
@@ -49,8 +50,16 @@ Dentro de este menu podras encontrar teletransportes a muchos lugares, es import
 
 ***
 
+> Cuando ingreses al ayuntamiento, encontraras estas 3 razas.
 
 ![Screenshot-7.png](https://i.postimg.cc/fLBm9GX7/Screenshot-7.png)
+
+Debes de dar click derecho para desplegar el menu de informacion de cada raza.
+
+***
+
+> Una vez des click derecho en una de las razas podrás visualizar este menú.
+
 ![Screenshot-8.png](https://i.postimg.cc/rpGS80wP/Screenshot-8.png)
 
 
