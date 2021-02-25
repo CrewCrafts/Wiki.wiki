@@ -1,6 +1,13 @@
 > Al entrar por primera vez debes de registrarte en el servidor
 
 [![Registro.png](https://i.postimg.cc/MZ9vb0LD/Registro.png)](https://postimg.cc/nMQFnmpj)
+[![Screenshot-2.png](https://i.postimg.cc/WbKmScyX/Screenshot-2.png)
+[![Screenshot-3.png](https://i.postimg.cc/brrbHmH7/Screenshot-3.png)
+[![Screenshot-4.png](https://i.postimg.cc/50x8j4HN/Screenshot-4.png)
+[![Screenshot-5.png](https://i.postimg.cc/Dz3rkdnG/Screenshot-5.png)
+[![Screenshot-6.png](https://i.postimg.cc/7hRzBSKf/Screenshot-6.png)
+[![Screenshot-7.png](https://i.postimg.cc/fLBm9GX7/Screenshot-7.png)
+[![Screenshot-8.png](https://i.postimg.cc/rpGS80wP/Screenshot-8.png)
 
 
 Una vez te registres en el servidor al entrar por primera vez necesitaras acercarte hasta el NPC que te llevara al servidor, al hacerle click derecho aparecerás en el Spawn de Survival. Una vez allí debes dirigirte hacia el **Ayuntamiento** para poder elegir tu raza, _elige bien ya que no podrás cambiarla!_. Hecho esto, podrás dirigirte a los portales de tu correspondiente mundo. En este Spawn tendrás la opción de realizar todo tipo de acciones, tanto, comprar y vender, realizar las promociones de rango, encantar, etc. 
