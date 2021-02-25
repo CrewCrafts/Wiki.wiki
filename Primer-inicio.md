@@ -1,3 +1,6 @@
+
+***
+
 > Al entrar por primera vez debes de registrarte en el servidor
 
 ![Registro.png](https://i.postimg.cc/MZ9vb0LD/Registro.png)
