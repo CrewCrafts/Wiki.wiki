@@ -37,6 +37,8 @@
 
 **Crafteos**
 * [Herramientas](https://github.com/CrewCrafts/Wiki/wiki/Herramientas)
+* [Armaduras](https://github.com/CrewCrafts/Wiki/wiki/Armaduras)
+* [Armas](https://github.com/CrewCrafts/Wiki/wiki/Armas)
 
 **Contenedores**
 * [¿Que son los contenedores?](https://github.com/CrewCrafts/Wiki/wiki/¿Que-son-los-contenedores%3F)
