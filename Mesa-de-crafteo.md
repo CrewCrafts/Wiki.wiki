@@ -10,7 +10,7 @@ A sí luce el contenedor:
 ### Recetas:
 
 
-1. ### Armadura de esqueleto ○ puro
+### Armadura de esqueleto ○ puro
 > Casco de esqueleto ○ puro
 
 > ![Casco de esqueleto crafteo](https://i.ibb.co/QNScv9G/image.png)
