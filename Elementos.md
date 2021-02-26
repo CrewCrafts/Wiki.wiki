@@ -14,3 +14,6 @@ Lista de elementos y su obtención:
 ***
 4. 
 > * [Lingote de acero](https://github.com/CrewCrafts/Wiki/wiki/Altos-Hornos#Lingote-De-Acero)
+***
+5. 
+> * [Hueso reforzado](https://github.com/CrewCrafts/Wiki/wiki/Yunque#Hueso-Reforzado)
