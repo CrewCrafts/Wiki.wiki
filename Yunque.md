@@ -11,7 +11,7 @@ Así luce un yunque:
 
 ### Recetas:
 
-Hueso reforzado
+1. ### Hueso reforzado
 > ![Hueso reforzado receta](https://i.ibb.co/VmPdysK/image.png)
 
 
