@@ -20,3 +20,9 @@
 > Botas de acero ○ puro
 
 > ![Botas de acero crafteo](https://i.ibb.co/fCLHyLr/image.png)
+
+***
+
+2. ### Armadura de esqueleto ○ puro
+
+> Los crafteos de esta armadura se encuentran [aquí](https://github.com/CrewCrafts/Wiki/wiki/Mesa-de-crafteo#Armadura-de-esqueleto-○-puro)
