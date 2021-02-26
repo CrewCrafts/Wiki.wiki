@@ -4,4 +4,4 @@ Lista de elementos y su obtención:
 
 ***
 1. Mango para espada
-2. ![Mango para espada crafteo](https://i.ibb.co/PtXJBqD/image.png)
+ ![Mango para espada crafteo](https://i.ibb.co/PtXJBqD/image.png)
