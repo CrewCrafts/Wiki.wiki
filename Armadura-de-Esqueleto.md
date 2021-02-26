@@ -1,1 +1,1 @@
-a
+*Proximamente* [Crafteo armadura de esqueleto ○ puro](https://github.com/CrewCrafts/Wiki/wiki/Mesa-de-crafteo#armadura-de-esqueleto--puro)
