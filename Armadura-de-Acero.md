@@ -1,1 +1,1 @@
-*Trabajando en la pagina*
+*Trabajando en la pagina* [Crafteos armadura de acero ○ puro] (https://github.com/CrewCrafts/Wiki/wiki/Armadura#armadura-de-acero--puro)
