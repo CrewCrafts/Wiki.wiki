@@ -1,7 +1,7 @@
 ### Crafteos de armaduras.
 
 ***
-1. ### Armadura de acero ○ Puro
+### Armadura de acero ○ Puro
 > Se craftean igual que las armaduras normales pero con [Lingotes de acero](https://github.com/CrewCrafts/Wiki/wiki/Altos-Hornos#Lingote-De-Acero)
 
 
@@ -23,6 +23,6 @@
 
 ***
 
-2. ### Armadura de esqueleto ○ puro
+### Armadura de esqueleto ○ puro
 
 > Los crafteos de esta armadura se encuentran [aquí](https://github.com/CrewCrafts/Wiki/wiki/Mesa-de-crafteo#armadura-de-esqueleto--puro)
