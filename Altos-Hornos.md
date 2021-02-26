@@ -13,5 +13,6 @@ Así luce un alto horno:
 
 ***
 1. Lingote de acero
-> ![Lingote de acero crafteo](https://i.ibb.co/jJ45GwM/image.png)\n
+> ![Lingote de acero crafteo](https://i.ibb.co/jJ45GwM/image.png)
+
 > Los lingotes de acero salen en 2 slots pero tienen 50% de obtenerse o no.
