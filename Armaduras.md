@@ -25,4 +25,4 @@
 
 2. ### Armadura de esqueleto ○ puro
 
-> Los crafteos de esta armadura se encuentran [aquí](https://github.com/CrewCrafts/Wiki/wiki/Mesa-de-crafteo#Armadura-de-esqueleto-○-puro)
+> Los crafteos de esta armadura se encuentran [aquí](https://github.com/CrewCrafts/Wiki/wiki/Mesa-de-crafteo#armadura-de-esqueleto--puro)
