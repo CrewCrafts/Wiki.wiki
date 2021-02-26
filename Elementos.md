@@ -11,3 +11,6 @@ Lista de elementos y su obtención:
 ***
 3. 
 > ![Martillo de hierro](https://i.ibb.co/m6Lm4TK/image.png)
+***
+4. 
+> * [Lingote de acero](https://github.com/CrewCrafts/Wiki/wiki/Altos-Hornos#Lingote-De-Acero)
