@@ -1,1 +1,1 @@
-*Trabajando en la pagina* [Crafteos armaduras de acero ○ puro](https://github.com/CrewCrafts/Wiki/wiki/Armadura#armadura-de-acero--puro)
+*Trabajando en la pagina* [Crafteos armaduras de acero ○ puro](https://github.com/CrewCrafts/Wiki/wiki/Armaduras#armadura-de-acero--puro)
