@@ -8,3 +8,6 @@ Lista de elementos y su obtención:
 ***
 2. Mango para hacha
 > ![Mango para hacha crafteo](https://i.ibb.co/HnCcsJ2/image.png)
+***
+3. 
+> ![Martillo de hierro](https://i.ibb.co/m6Lm4TK/image.png)
