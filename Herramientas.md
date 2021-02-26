@@ -9,3 +9,7 @@
 1. ### Hacha de acero ○ Epico
 
 > ![Hacha acero ○ Epico Crafteo](https://i.ibb.co/RTPvRhH/image.png)
+***
+1. ### Pico de Esqueleto ○ Puro
+
+> ![Pico esqueleto ○ puro Crafteo](https://i.ibb.co/YfNSLc0/image.png)
