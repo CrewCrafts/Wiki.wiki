@@ -12,13 +12,6 @@ Así luce un alto horno:
 ### Recetas:
 
 ***
-
-![Lingote de acero](https://i.ibb.co/jhXsG0s/acero-lingote.png) Lingote de acero
-
-***
-
-![Lingote de acero crafteo](https://i.ibb.co/jJ45GwM/image.png)
-
-***
-
-Los lingotes de acero salen en 2 slots pero tienen 50% de obtenerse o no.
+1. Lingote de acero
+> ![Lingote de acero crafteo](https://i.ibb.co/jJ45GwM/image.png)
+> Los lingotes de acero salen en 2 slots pero tienen 50% de obtenerse o no.
