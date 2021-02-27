@@ -22,3 +22,6 @@ Dentro de la raza **Orcos** podrás encontrar las siguientes rangos y sus requis
 - Romper 4000 bloques.
 - Acumular 14 horas de tiempo jugado.
 - Matar 1000 mobs.
+
+
+*Pagina en Construcción*
