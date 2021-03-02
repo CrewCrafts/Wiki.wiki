@@ -28,3 +28,7 @@ Debes dirigirte al interior de la otra cueva y matar a varios Alient Grunt. Esto
 En esta maquina podrás convertir los _fragmentos de cristal_ en un _cristal XEN_. Este se utilizara posteriormente para poder viajar hacia la batalla final. En el siguiente ejemplo podra ver la forma correcta de utilizar la maquina:
 
 ![](https://i.postimg.cc/cCgrygyG/Screenshot-19.png)
+
+Una vez colocados los fragmentos subirá por la corriente de agua el cristal XEN
+
+![](https://i.postimg.cc/ZqbnYDtc/Screenshot-20.png)
