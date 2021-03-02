@@ -32,3 +32,29 @@ En esta maquina podrás convertir los _fragmentos de cristal_ en un _cristal XEN
 Una vez colocados los fragmentos subirá por la corriente de agua el cristal XEN
 
 ![](https://i.postimg.cc/ZqbnYDtc/Screenshot-20.png)
+
+> Teletransportador
+
+Una vez conseguimos el cristal XEN, nos dirigimos al teletransportador ubicado al borde de la isla 
+
+![](https://i.postimg.cc/t4H7w4B8/Screenshot-21.png)
+
+Depositamos el cristal donde nos indica la flecha, si lo hicimos correctamente se encenderá la lampara de la siguiente forma:
+
+![](https://i.postimg.cc/NfX5dHk1/Screenshot-22.png)
+
+Una vez se encienda nos acercamos al bloque de oro y este nos teletransportara a la batalla final.
+
+> Batalla final
+
+![](https://i.postimg.cc/7brPFKnS/Screenshot-23.png)
+
+Una vez dentro de la guarida de Gonarch debemos de enfrentarlo.
+
+![](https://i.postimg.cc/TwHp4jsc/Screenshot-24.png)
+
+Gonarch es un mob muy fuerte, así que debes de ir preparado para enfrentarlo.
+
+![](https://i.postimg.cc/J0k4YfZ1/Screenshot-25.png)
+
+Una vez lo derrotes aparecerá un cristal de plata en el rio que recorre la isla. Deberás derrotar varias veces a Gonarch para conseguir tu ascenso.
