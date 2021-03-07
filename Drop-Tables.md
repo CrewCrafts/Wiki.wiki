@@ -8,6 +8,8 @@
 > 
 **Moneda de Plata falsa** `x12` `10%` (No aplica a zombies templarios)
 
+***
+
 > ### Blazes, Wither Skeletons
 **Moneda de Oro** `x2` `5%` ![Moneda de oro](https://i.ibb.co/sCg13f8/monedaoro.png) (No aplica en la promo Oro)
 > 
