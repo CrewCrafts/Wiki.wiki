@@ -41,10 +41,18 @@
 
 ***
 
-> ### SilverFish
+> ### `SilverFish`
 **Moneda de Plata** `x20` `20%` ![Moneda de plata](https://i.ibb.co/ZY5pY5j/monedaplata.png) *(No aplica en XEN) (No aplica a mobs spawneados mediante spawners)*
 
 ***
 
-> ### Endermites
+> ### `Endermites`
 **Crewnita Falsa** `x1` `0.01%` *(No aplica en XEN)*
+
+***
+
+> ### `Momias` *(Husk)*
+**Moneda de Oro** `x2` `4%` ![Moneda de oro](https://i.ibb.co/sCg13f8/monedaoro.png) *(No aplica en la promo Oro)*
+**Moneda de Plata** `x6` `10%` ![Moneda de plata](https://i.ibb.co/ZY5pY5j/monedaplata.png) *(No aplica en la promo Oro)*
+
+- Husk (Momias)
