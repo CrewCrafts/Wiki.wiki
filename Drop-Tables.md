@@ -18,3 +18,12 @@
 **Moneda de Plata falsa** `x12` `15%` (No aplica en la promo Oro)
 > 
 **Moneda de Oro falsa** `x4` `5%` (No aplica en la promo Oro)
+
+***
+
+### `Ahogados`
+**Moneda de Oro** `x1` `2%` ![Moneda de oro](https://i.ibb.co/sCg13f8/monedaoro.png)
+> 
+**Moneda de Plata** `x6` `20%` ![Moneda de plata](https://i.ibb.co/ZY5pY5j/monedaplata.png)
+> 
+**Moneda de Plata falsa** `x12` `20%`
