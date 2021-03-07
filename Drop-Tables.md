@@ -21,9 +21,17 @@
 
 ***
 
-### `Ahogados`
+> ### `Ahogados`
 **Moneda de Oro** `x1` `2%` ![Moneda de oro](https://i.ibb.co/sCg13f8/monedaoro.png)
 > 
 **Moneda de Plata** `x6` `20%` ![Moneda de plata](https://i.ibb.co/ZY5pY5j/monedaplata.png)
 > 
 **Moneda de Plata falsa** `x12` `20%`
+
+***
+
+> ### `Endermans`
+**Moneda de Oro** `x1` `5%` ![Moneda de oro](https://i.ibb.co/sCg13f8/monedaoro.png)
+**Moneda de Plata** `x6` `15%` ![Moneda de plata](https://i.ibb.co/ZY5pY5j/monedaplata.png)
+**Moneda de Plata falsa** `x12` `15%`
+**Crewnita** `x1` `0.01%` ![Crewnita](https://i.ibb.co/TPWFyNt/crewnita.png)
