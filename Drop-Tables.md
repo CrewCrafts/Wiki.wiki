@@ -4,6 +4,6 @@
 ### Arañas de cueva, Creepers, Esqueletos, Arañas, Zombies
 
 > Moneda de Oro x1 1%
-> ![Moneda de plata](https://ibb.co/rcYRcYj) Moneda de Plata x6 10%
+> ![Moneda de plata](https://i.ibb.co/ZY5pY5j/monedaplata.png) Moneda de Plata x6 10%
 > Moneda de Plata falsa x12 10% (No aplica a zombies templarios)
 
