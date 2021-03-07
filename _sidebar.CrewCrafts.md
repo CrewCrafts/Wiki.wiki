@@ -15,6 +15,7 @@
 **Mecanicas**
 * [Nexos](https://github.com/CrewCrafts/Wiki/wiki/Nexos)
 * [Sed](https://github.com/CrewCrafts/Wiki/wiki/Sed)
+* [Drop Tables](https://github.com/CrewCrafts/Wiki/wiki/Drop-Tables)
 * [Promoción a Plata](https://github.com/CrewCrafts/Wiki/wiki/Promoción-a-Plata)
 * [Promoción a Oro](https://github.com/CrewCrafts/Wiki/wiki/Promoción-a-Oro)
 * [Promoción a Platino](https://github.com/CrewCrafts/Wiki/wiki/Promoción-a-Platino)
