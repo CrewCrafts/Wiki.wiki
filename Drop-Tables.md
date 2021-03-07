@@ -53,11 +53,14 @@
 
 > ### `Momias` *(Husk)*
 **Moneda de Oro** `x2` `4%` ![Moneda de oro](https://i.ibb.co/sCg13f8/monedaoro.png) *(No aplica en la promo Oro)*
+> 
 **Moneda de Plata** `x6` `10%` ![Moneda de plata](https://i.ibb.co/ZY5pY5j/monedaplata.png) *(No aplica en la promo Oro)*
 
 ***
 
 > ### `Pillagers`
 **Moneda de Oro** `x5` `2%` ![Moneda de oro](https://i.ibb.co/sCg13f8/monedaoro.png)
+> 
 **Moneda de Plata falsa** `x12` `10%`
+> 
 **Crewnita Falsa** `x1` `0.05%` *(No aplica a mobs spawneados mediante spawners)*
