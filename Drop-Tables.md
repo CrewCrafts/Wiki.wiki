@@ -6,7 +6,7 @@
 > 
 **Moneda de Plata** `x6` `10%` ![Moneda de plata](https://i.ibb.co/ZY5pY5j/monedaplata.png)
 > 
-**Moneda de Plata falsa** `x12` `10%` (No aplica a zombies templarios)
+**Moneda de Plata falsa** `x12` `10%` *(No aplica a zombies templarios)*
 
 ***
 
@@ -43,3 +43,8 @@
 
 > ### SilverFish
 **Moneda de Plata** `x20` `20%` ![Moneda de plata](https://i.ibb.co/ZY5pY5j/monedaplata.png) *(No aplica en XEN) (No aplica a mobs spawneados mediante spawners)*
+
+***
+
+> ### Endermites
+**Crewnita Falsa** `x1` `0.01%` *(No aplica en XEN)*
