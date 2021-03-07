@@ -11,13 +11,13 @@
 ***
 
 > ### `Blazes, Wither Skeletons`
-**Moneda de Oro** `x2` `5%` ![Moneda de oro](https://i.ibb.co/sCg13f8/monedaoro.png) (No aplica en la promo Oro)
+**Moneda de Oro** `x2` `5%` ![Moneda de oro](https://i.ibb.co/sCg13f8/monedaoro.png) *(No aplica en la promo Oro)*
 > 
-**Moneda de Plata** `x6` `15%` ![Moneda de plata](https://i.ibb.co/ZY5pY5j/monedaplata.png) (No aplica en la promo Oro)
+**Moneda de Plata** `x6` `15%` ![Moneda de plata](https://i.ibb.co/ZY5pY5j/monedaplata.png) *(No aplica en la promo Oro)*
 > 
-**Moneda de Plata falsa** `x12` `15%` (No aplica en la promo Oro)
+**Moneda de Plata falsa** `x12` `15%` *(No aplica en la promo Oro)*
 > 
-**Moneda de Oro falsa** `x4` `5%` (No aplica en la promo Oro)
+**Moneda de Oro falsa** `x4` `5%` *(No aplica en la promo Oro)*
 
 ***
 
@@ -42,4 +42,4 @@
 ***
 
 > ### SilverFish
-**Moneda de Plata** `x20` `20%` ![Moneda de plata](https://i.ibb.co/ZY5pY5j/monedaplata.png) (No aplica en XEN) (No aplica a mobs spawneados mendiante spawners)
+**Moneda de Plata** `x20` `20%` ![Moneda de plata](https://i.ibb.co/ZY5pY5j/monedaplata.png) *(No aplica en XEN) (No aplica a mobs spawneados mediante spawners)*
