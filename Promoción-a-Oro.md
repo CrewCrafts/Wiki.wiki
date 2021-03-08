@@ -25,4 +25,28 @@ Cuando estés camino a la cueva del troll posterior a haber recolectado magia, t
 ![](https://i.postimg.cc/RZjQ3cyP/oro6.png)
 
 
+> Troll de Escarcha
 
+Dentro de la cueva se encuentra el Troll de Escarcha, es algo distraído así que si no lo golpeas directamente no te dañara, pero ten cuidado con sus guardias de la cueva que son muy fuertes.
+
+![](https://i.postimg.cc/WpXGmRxq/oro7.png)
+
+
+> Contenedor de Magia
+
+Dentro de este contenedor debes de tirar la magia antes recolectada, para que esta funcione correctamente debes de tirar un máximo de 5 botellas de magia.
+
+![](https://i.postimg.cc/9fZPyDjc/oro8.png)
+
+> Accionador
+
+Luego de que colocaras la magia en su lugar debes de accionar la palanca que esta encima de esta maquina. Cuando hagas esto el Troll de Escarcha comenzara a recibir daño sin percatarse de tu presencia.
+
+![](https://i.postimg.cc/qqM8fQ67/oro9.png)
+
+
+> Cristal de Oro
+
+Una vez muerto el Troll de Escarcha, puedes recolectar el cristal de Oro para subir de división, deberás derrotar varias veces al Troll de Escarcha según la cantidad de cristales que necesites.
+
+![](https://i.postimg.cc/Gtqx96nY/oro10.png)
