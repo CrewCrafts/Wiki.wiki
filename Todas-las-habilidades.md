@@ -1,3 +1,33 @@
+> Agricultura
+
+> Forrajeo
+
+> Minería
+
+> Pescadería
+
+> Excavación
+
+> Arquería
+
+> Defensa
+
+> Lucha
+
+> Resistencia
+
+> Agilidad
+
+> Alquimia
+
+> Encantador
+
+> Brujería
+
+> Curación
+
+> Forjar
+
 Reponer (agricultura): vuelve a plantar cultivos automáticamente durante un tiempo determinado. Haz clic derecho con una azada y rompe un cultivo para activarlo. Funciona con trigo, zanahorias, patatas, verrugas inferiores y remolacha.
 
 Treecapitator (forrajeo): rompe árboles enteros instantáneamente durante un tiempo determinado. Haz clic derecho con un hacha y rompe un tronco para activarlo. Funciona mejor con robles, abedules y abetos (una cuadra de ancho). El algoritmo no es definitivo y se mejorará más adelante para que funcione perfectamente con todos los tipos de árboles.
