@@ -51,3 +51,4 @@
 **Habilidades**
 * [¿Que son las habilidades?](https://github.com/CrewCrafts/Wiki/wiki/¿Que-son-las-habilidades%3F)
 * [¿Como se suben de nivel?](https://github.com/CrewCrafts/Wiki/wiki/¿Como-se-suben-de-nivel%3F)
+* [Todas las habilidades](https://github.com/CrewCrafts/Wiki/wiki/Todas-las-habilidades)
