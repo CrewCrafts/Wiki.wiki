@@ -13,42 +13,42 @@ Ganaras XP talando madera de los arboles.
 Ganaras XP minando piedra y minerales.
 
 
-> Pescadería
+> **Pescadería**
 
 Ganaras XP atrapando pescados.
 
 
-> Excavación
+> **Excavación**
 
 Ganaras XP excavando con la pala.
 
 
-> Arquería
+> **Arquería**
 
 Ganaras XP cuando dañes a mobs o jugadores con el arco.
 
 
-> Defensa
+> **Defensa**
 
 Ganaras XP cuando recibas daño de parte de un mob o jugador.
 
 
-> Lucha
+> **Lucha**
 
 Ganaras XP cuando dañes a un mob o jugador con armas cuerpo a cuerpo.
 
 
-> Resistencia
+> **Resistencia**
 
 Ganaras XP al caminar y correr.
 
 
-> Agilidad
+> **Agilidad**
 
 Ganaras XP al saltar y hacerte daño por caída.
 
 
-> Alquimia
+> **Alquimia**
 
 Ganaras XP al fabricar pociones.
 
@@ -58,12 +58,12 @@ Ganaras XP al fabricar pociones.
 _Habilidad no disponible_
 
 
-> Brujería
+> **Brujería**
 
 Ganaras XP al usar habilidades con mana.
 
 
-> Curación
+> **Curación**
 
 Ganaras XP al realizarte curaciones con pociones o efectos.
 
