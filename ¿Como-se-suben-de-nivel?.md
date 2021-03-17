@@ -2,8 +2,11 @@
 
 Ganaras XP recogiendo las cosechas.
 
+
 > **Forrajeo**
+
 Ganaras XP talando madera de los arboles.
+
 
 > Minería
 
