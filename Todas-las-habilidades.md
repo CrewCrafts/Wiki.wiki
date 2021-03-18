@@ -1,34 +1,43 @@
-> Agricultura
+Todas las habilidades van escalando, esto puedes verlo al usar el /skills, aquí se muestran como son en su nivel mas básico.
 
-> Forrajeo
+> **Agricultura**
 
-> Minería
+* Cosecha abundante: Posibilidad del 10% de obtener doble drop con los cultivos.
+* Agricultor: Gana 10% mas de XP al cultivar.
+* Maestro de Guadaña: Aumenta el daño de las azadas en un 3%
+* Genetista: Aumenta la ganancia de saturación de los alimentos.
+* Replantar _(Habilidad activa)_: Vuelve a plantar cultivos automáticamente durante un tiempo determinado. Haz clic derecho con una azada y rompe un cultivo para activarlo. Funciona con trigo, zanahorias, patatas, verrugas inferiores y remolacha.
 
-> Pescadería
+> **Forrajeo**
 
-> Excavación
+* Treecapitator: rompe árboles enteros instantáneamente durante un tiempo determinado. Haz clic derecho con un hacha y rompe un tronco para activarlo. Funciona mejor con robles, abedules y abetos (una cuadra de ancho). El algoritmo no es definitivo y se mejorará más adelante para que funcione perfectamente con todos los tipos de árboles.
 
-> Arquería
+> **Minería**
 
-> Defensa
+> **Pescadería**
 
-> Lucha
+> **Excavación**
 
-> Resistencia
+> **Arquería**
 
-> Agilidad
+> **Defensa**
 
-> Alquimia
+> **Lucha**
+
+> **Resistencia**
+
+> **Agilidad**
+
+> **Alquimia**
 
 > Encantador
 
-> Brujería
+> **Brujería**
 
-> Curación
+> **Curación**
 
 > Forjar
 
-Reponer (agricultura): vuelve a plantar cultivos automáticamente durante un tiempo determinado. Haz clic derecho con una azada y rompe un cultivo para activarlo. Funciona con trigo, zanahorias, patatas, verrugas inferiores y remolacha.
 
 Treecapitator (forrajeo): rompe árboles enteros instantáneamente durante un tiempo determinado. Haz clic derecho con un hacha y rompe un tronco para activarlo. Funciona mejor con robles, abedules y abetos (una cuadra de ancho). El algoritmo no es definitivo y se mejorará más adelante para que funcione perfectamente con todos los tipos de árboles.
 
