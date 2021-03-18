@@ -6,11 +6,15 @@ Todas las habilidades van escalando, esto puedes verlo al usar el /skills, aquí
 * Agricultor: Gana 10% mas de XP al cultivar.
 * Maestro de Guadaña: Aumenta el daño de las azadas en un 3%
 * Genetista: Aumenta la ganancia de saturación de los alimentos.
-* Replantar _(Habilidad activa)_: Vuelve a plantar cultivos automáticamente durante un tiempo determinado. Haz clic derecho con una azada y rompe un cultivo para activarlo. Funciona con trigo, zanahorias, patatas, verrugas inferiores y remolacha.
+* Replantar _(Habilidad activa)_: Vuelve a plantar cultivos automáticamente durante un tiempo determinado. Haz clic derecho con una azada y rompe un cultivo para activarlo. Funciona con trigo, zanahorias, patatas, verrugas infernales y remolacha.
 
 > **Forrajeo**
 
-* Treecapitator: rompe árboles enteros instantáneamente durante un tiempo determinado. Haz clic derecho con un hacha y rompe un tronco para activarlo. Funciona mejor con robles, abedules y abetos (una cuadra de ancho). El algoritmo no es definitivo y se mejorará más adelante para que funcione perfectamente con todos los tipos de árboles.
+* Leñador: Posibilidad del 10% de obtener doble tronco al talar arboles.
+* Forrajero: Gana 10% mas de XP al talar arboles.
+* Maestro del Hacha: Aumenta el daño de la hachas en un 4%.
+* Valor: Obtienes +1  de fuerza al sostener un hacha.
+* Treecapitator _(Habilidad activa)_: Rompe árboles enteros instantáneamente durante 5 segundos. Haz clic derecho con un hacha y rompe un tronco para activarlo. Funciona mejor con robles, abedules y abetos (una cuadra de ancho).
 
 > **Minería**
 
