@@ -2,6 +2,19 @@
 
 ***
 
+> ### `Regeneración de menas`
+
+Si picas una mena de **Carbón, Hierro, Oro, Redstone o lapislasuli** esta se convertirá en bedrock y a los `2m` / `120s` se regenerara.
+Si picas un **bloque de redstone** este se convertirá en concreto rojo y a los `10m` se regenerara.
+Si picas piedra se convertirá en adoquin y a los `30s` se regenerara.
+Si picas grava se regenerara a los `2m`.
+Si picas una mena de morganita ![Morganita](https://i.ibb.co/71X6MgK/morganita.png) se regenerara en `--`.
+Mena de morganita:
+
+> ![Mena de Morganita](https://i.ibb.co/gwBmcc8/image.png)
+
+***
+
 > ### `SilverFishes`
 
 Algunas menas tienen una probabilidad de generar un silverfish modificado
