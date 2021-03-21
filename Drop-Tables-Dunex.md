@@ -14,7 +14,7 @@
 
 > ### `Pez de plata`
 
-**[Pez de plata Drops](https://github.com/CrewCrafts/Wiki/wiki/Drop-Tables#silverfish)**
++ **[Pez de plata Drops](https://github.com/CrewCrafts/Wiki/wiki/Drop-Tables#silverfish)**
 
 ***
 
