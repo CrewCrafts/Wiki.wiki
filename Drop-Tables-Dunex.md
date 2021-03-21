@@ -14,4 +14,4 @@
 
 ### > `Pez plata`
 
-![Pez Plata Drops](https://github.com/CrewCrafts/Wiki/wiki/Drop-Tables#silverfish)
+*[Pez Plata Drops](https://github.com/CrewCrafts/Wiki/wiki/Drop-Tables#silverfish)
