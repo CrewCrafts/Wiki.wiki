@@ -57,3 +57,9 @@ Estos silverfish cuentan con:
 > Cuando ellos te golpean te dara fatiga minera I por `20s`.
 
 > Si los golpeas recibiras Wither I.
+
+***
+
+> ### `Bloques de redstone`
+
+Si minas un bloque de redstone este tiene `50%` de probabilidad de darte un rubí ![Rubies](https://i.ibb.co/z2rqq0H/rubi.png) pero tambien tiene `55%` de explotar al ser minado
