@@ -81,3 +81,15 @@ Estos silverfish cuentan con:
 > ### `Bloques de redstone`
 
 Si minas un bloque de redstone este tiene `50%` de probabilidad de darte un rubí ![Rubies](https://i.ibb.co/z2rqq0H/rubi.png) pero tambien tiene `55%` de explotar al ser minado
+
+***
+
+> ### `Mena de morganita`
+
+Este es un nuevo mineral el cual tiene su propio ore dentro de esta dungeon, si lo picas necesitas tener 1 slot libre para poder recibirla.
+
+Mena de morganita:
+
+> ![Mena de Morganita](https://i.ibb.co/gwBmcc8/image.png)
+
+> Morganita: ![Morganita](https://i.ibb.co/71X6MgK/morganita.png)
