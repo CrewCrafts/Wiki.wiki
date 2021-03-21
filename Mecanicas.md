@@ -2,13 +2,13 @@
 
 ***
 
-### > **SilverFishes**
+> ### **SilverFishes**
 
 Algunas menas tienen una probabilidad de generar un silverfish modificado
 
 Lista de tipos de silverfish y sus modificaciónes:
 
-### > **SilverFish de plata, oro y grava*
+> ### **SilverFish de plata, oro y grava*
 
 Estos silverfish tienen `50%` de probabilidad de spawnear al picar una mena de hierro y oro o al picar grava.
 
