@@ -12,6 +12,14 @@
 
 ***
 
-> ### `Pez plata`
+> ### `Pez de plata`
 
-**[Pez Plata Drops](https://github.com/CrewCrafts/Wiki/wiki/Drop-Tables#silverfish)**
+**[Pez de plata Drops](https://github.com/CrewCrafts/Wiki/wiki/Drop-Tables#silverfish)**
+
+***
+
+> ### `Pez de lapislasuli`
+
+**Lapis lasuli** `x6` `55%`
+
++ **[Pez de plata Drops](https://github.com/CrewCrafts/Wiki/wiki/Drop-Tables#silverfish)**
