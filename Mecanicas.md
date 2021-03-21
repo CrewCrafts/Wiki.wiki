@@ -38,7 +38,7 @@ Estos silverfish cuentan con:
 
 > **`15` de vida**
 
-Cuando ellos te golpean te prenderas fuego.
+> Cuando ellos te golpean te prenderas fuego.
 
 > ### **SilverFish de lapis lasuli**
 
@@ -54,5 +54,6 @@ Estos silverfish cuentan con:
 
 > **`15` de vida**
 
-Cuando ellos te golpean te dara fatiga minera I por `20s`.
-Si los golpeas recibiras Wither I.
+> Cuando ellos te golpean te dara fatiga minera I por `20s`.
+
+> Si los golpeas recibiras Wither I.
