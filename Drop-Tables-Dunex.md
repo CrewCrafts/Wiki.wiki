@@ -16,6 +16,10 @@
 
 + **[Pez de plata Drops](https://github.com/CrewCrafts/Wiki/wiki/Drop-Tables#silverfish)**
 
+> ### `Bloque de redstone`
+
+**Rubí** `x1` `55%` ![Rubies](https://i.ibb.co/z2rqq0H/rubi.png)
+
 ***
 
 > ### `Pez de lapislasuli`
