@@ -1,4 +1,4 @@
-### > `Mineros`
+> ### `Mineros`
 
 **Diamante/s** `x1-3` `20%`
 
@@ -12,6 +12,6 @@
 
 ***
 
-### > `Pez plata`
+> ### `Pez plata`
 
 **[Pez Plata Drops](https://github.com/CrewCrafts/Wiki/wiki/Drop-Tables#silverfish)**
