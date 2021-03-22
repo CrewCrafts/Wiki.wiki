@@ -104,6 +104,9 @@ Si le das click derecho a 1 de estos arbustos te dará un loot, podrás volver a
 Este es el drop table:
 
 **Pepita de hierro** `0-48`
+
 **Polvo de huesos** `0-30`
+
 **Polvora** `0-12`
+
 **Arcilla** `20-32`
