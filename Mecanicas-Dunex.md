@@ -99,9 +99,10 @@ Mena de morganita:
 > ### `Arbustos`
 
 > ![Arbusto](https://i.ibb.co/bzGYCYP/imagen-2021-03-21-235555.png)
+
 Si le das click derecho a 1 de estos arbustos te dará un loot, podrás volver a clickear el mismo luego de `5m`.
 
-Este es el drop table:
+> ### **Drop Table**:
 
 **Pepita de hierro** `0-48`
 
