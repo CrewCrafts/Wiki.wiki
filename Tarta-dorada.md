@@ -7,3 +7,5 @@ Esta te otorga:
 > **Regeneración** `6s` `I`
 
 > **Absorción** `25s` `III`
+
+y recupera `17` **puntos de hambre**. *(8 muslos y medio)*
