@@ -1,4 +1,4 @@
-**La `tarta dorada` ![tarta dorada](https://i.ibb.co/9qmJd3f/tarta-manza-dorada.png) se obtiene con `20` **lingotes de oro** y `16` de **masa** en la tienda de Henry.
+**La `tarta dorada` ![tarta dorada](https://i.ibb.co/9qmJd3f/tarta-manza-dorada.png) se obtiene con `20` lingotes de oro y `16` de masa en la tienda de Henry.**
 
 Esta te otorga:
 
