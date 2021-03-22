@@ -2,7 +2,7 @@
 
 ***
 
-> ### `Esencia de suerte`
+> ### `Esencia de suerte` ![esencia](https://i.ibb.co/zJJfYkx/Suerte.png)
 
 > ![crafteo](https://i.ibb.co/HtZgS9H/image.png)
 
@@ -20,7 +20,7 @@
 
 ***
 
-> ### `Esencia de resistencia`
+> ### `Esencia de resistencia` ![esencia](https://i.ibb.co/TvnHMQY/resistencia2.png)
 
 > ![crafteo](https://i.ibb.co/xzs4W6T/image.png)
 
@@ -40,7 +40,7 @@
 
 ***
 
-> ### `Esencia de seda`
+> ### `Esencia de seda` ![esencia](https://i.ibb.co/NTJm31L/seda2.png)
 
 > ![crafteo](https://i.ibb.co/1MNsdSY/image.png)
 
@@ -60,7 +60,7 @@
 
 ***
 
-> ### `Esencia de seda`
+> ### `Esencia de absorción` ![esencia](https://i.ibb.co/HV1MwQz/ab2.png)
 
 > ![crafteo](https://i.ibb.co/WH1Lwct/image.png)
 
