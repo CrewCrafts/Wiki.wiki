@@ -36,6 +36,15 @@
 > Hachas
 > * [Acero](https://github.com/CrewCrafts/Wiki/wiki/Hacha-de-Acero)
 
+> Alimentos
+> * [Masa](https://github.com/CrewCrafts/Wiki/wiki/Masa)
+> * [Queso](https://github.com/CrewCrafts/Wiki/wiki/Queso)
+> * [Pan con queso](https://github.com/CrewCrafts/Wiki/wiki/Pan-con-queso)
+> * [Baguette](https://github.com/CrewCrafts/Wiki/wiki/Baguette)
+> * [Tarta de manzana](https://github.com/CrewCrafts/Wiki/wiki/Tarta-de-manzana)
+> * [Tarta de queso](https://github.com/CrewCrafts/Wiki/wiki/Tarta-de-queso)
+> * [Tarta dorada](https://github.com/CrewCrafts/Wiki/wiki/Tarta-dorada)
+
 **Crafteos**
 * [Herramientas](https://github.com/CrewCrafts/Wiki/wiki/Herramientas)
 * [Armaduras](https://github.com/CrewCrafts/Wiki/wiki/Armaduras)
