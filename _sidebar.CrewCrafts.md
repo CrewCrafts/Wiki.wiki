@@ -21,6 +21,10 @@
 * [Promoción a Platino](https://github.com/CrewCrafts/Wiki/wiki/Promoción-a-Platino)
 * [Promoción a Diamante](https://github.com/CrewCrafts/Wiki/wiki/Promoción-a-Diamante)
 
+**Encantamientos**
+* [Esencias](https://github.com/CrewCrafts/Wiki/wiki/Esencias)
+* [Crafteo esencias](https://github.com/CrewCrafts/Wiki/wiki/Esencias-Crafteos)
+
 **Items especiales**
 
 > Armaduras
