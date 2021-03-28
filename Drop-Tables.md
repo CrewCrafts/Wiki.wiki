@@ -71,7 +71,7 @@ Las **probabilidades** se ven afectadas por el **nivel del mob** y por el encant
 
 > ### `Nether`
 
-A cualquier **mob** que este en el **nether** `exceptuando los Blazes y los Magma Cubes` se les agrega este **drop table** además de la suya:
+A cualquier **mob** que este en el **nether** `exceptuando los Blazes y los Magma Cubes` se les agrega este **drop table** además del suyo:
 
 **Piedra Infernal** `x1-12` `50%` *(No aplica a mobs spawneados mediante spawners)*
 >
