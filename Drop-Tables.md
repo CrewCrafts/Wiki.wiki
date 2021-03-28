@@ -11,22 +11,22 @@
 ***
 
 > ### `Blazes, Wither Skeletons`
-**Moneda de Oro** `x2` `5%` ![Moneda de oro](https://i.ibb.co/sCg13f8/monedaoro.png) *(No aplica en la promo Oro)*
+**Moneda de Oro** `x1-2` `5%` ![Moneda de oro](https://i.ibb.co/sCg13f8/monedaoro.png) *(No aplica en la promo Oro)*
 > 
-**Moneda de Plata** `x6` `15%` ![Moneda de plata](https://i.ibb.co/ZY5pY5j/monedaplata.png) *(No aplica en la promo Oro)*
+**Moneda de Plata** `x1-6` `15%` ![Moneda de plata](https://i.ibb.co/ZY5pY5j/monedaplata.png) *(No aplica en la promo Oro)*
 > 
-**Moneda de Plata falsa** `x12` `15%` *(No aplica en la promo Oro)*
+**Moneda de Plata falsa** `x1-12` `15%` *(No aplica en la promo Oro)*
 > 
-**Moneda de Oro falsa** `x4` `5%` *(No aplica en la promo Oro)*
+**Moneda de Oro falsa** `x1-4` `5%` *(No aplica en la promo Oro)*
 
 ***
 
 > ### `Ahogados`
-**Moneda de Oro** `x1` `2%` ![Moneda de oro](https://i.ibb.co/sCg13f8/monedaoro.png)
+**Moneda de Oro** `x1-1` `2%` ![Moneda de oro](https://i.ibb.co/sCg13f8/monedaoro.png)
 > 
-**Moneda de Plata** `x6` `20%` ![Moneda de plata](https://i.ibb.co/ZY5pY5j/monedaplata.png)
+**Moneda de Plata** `x1-6` `20%` ![Moneda de plata](https://i.ibb.co/ZY5pY5j/monedaplata.png)
 > 
-**Moneda de Plata falsa** `x12` `20%`
+**Moneda de Plata falsa** `x1-12` `20%`
 
 ***
 
@@ -35,14 +35,14 @@
 > 
 **Moneda de Oro** `x1` `5%` ![Moneda de oro](https://i.ibb.co/sCg13f8/monedaoro.png)
 > 
-**Moneda de Plata** `x6` `15%` ![Moneda de plata](https://i.ibb.co/ZY5pY5j/monedaplata.png)
+**Moneda de Plata** `x1-6` `15%` ![Moneda de plata](https://i.ibb.co/ZY5pY5j/monedaplata.png)
 > 
-**Moneda de Plata falsa** `x12` `15%`
+**Moneda de Plata falsa** `x1-12` `15%`
 
 ***
 
 > ### `SilverFish`
-**Moneda de Plata** `x20` `20%` ![Moneda de plata](https://i.ibb.co/ZY5pY5j/monedaplata.png) *(No aplica en XEN) (No aplica a mobs spawneados mediante spawners)*
+**Moneda de Plata** `x1-20` `20%` ![Moneda de plata](https://i.ibb.co/ZY5pY5j/monedaplata.png) *(No aplica en XEN) (No aplica a mobs spawneados mediante spawners)*
 
 ***
 
@@ -52,15 +52,15 @@
 ***
 
 > ### `Momias` *(Husk)*
-**Moneda de Oro** `x2` `4%` ![Moneda de oro](https://i.ibb.co/sCg13f8/monedaoro.png) *(No aplica en la promo Oro)*
+**Moneda de Oro** `x1-4` `5%` ![Moneda de oro](https://i.ibb.co/sCg13f8/monedaoro.png) *(No aplica en la promo Oro)*
 > 
-**Moneda de Plata** `x6` `10%` ![Moneda de plata](https://i.ibb.co/ZY5pY5j/monedaplata.png) *(No aplica en la promo Oro)*
+**Moneda de Plata** `x1-6` `10%` ![Moneda de plata](https://i.ibb.co/ZY5pY5j/monedaplata.png) *(No aplica en la promo Oro)*
 
 ***
 
 > ### `Pillagers`
-**Moneda de Oro** `x5` `2%` ![Moneda de oro](https://i.ibb.co/sCg13f8/monedaoro.png)
+**Moneda de Oro** `x1-5` `2%` ![Moneda de oro](https://i.ibb.co/sCg13f8/monedaoro.png)
 > 
-**Moneda de Plata falsa** `x12` `10%`
+**Moneda de Plata falsa** `x1-12` `10%`
 > 
 **Crewnita Falsa** `x1` `0.05%` *(No aplica a mobs spawneados mediante spawners)*
