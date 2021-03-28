@@ -66,3 +66,19 @@ Las **probabilidades** se ven afectadas por el **nivel del mob** y por el encant
 **Moneda de Plata falsa** `x1-12` `10%`
 > 
 **Crewnita Falsa** `x1` `0.05%` *(No aplica a mobs spawneados mediante spawners)*
+
+***
+
+> ### `Nether`
+
+A cualquier **mob** que este en el **nether** `exceptuando los Blazes y los Magma Cubes` se les agrega este **drop table** además de la suya:
+
+**Piedra Infernal** `x1-12` `50%` *(No aplica a mobs spawneados mediante spawners)*
+>
+**Arena de almas** `x1-4` `40%` *(No aplica a mobs spawneados mediante spawners)*
+>
+**Polvo de blaze** `x1` `10%` *(No aplica a mobs spawneados mediante spawners)*
+>
+**Crema de magma** `x1` `10%` *(No aplica a mobs spawneados mediante spawners)*
+>
+**Verruga del nether** `x1` `15%` *(No aplica a mobs spawneados mediante spawners)*
