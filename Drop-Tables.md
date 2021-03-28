@@ -1,5 +1,7 @@
 ### En esta seccion podras ver cada los *drop tables* o *loot tables* de los mobs con cada % y cantidad de items.
 
+Las **probabilidades** se ven afectadas por el **nivel del mob** y por el encantamiento `saqueo` y su nivel.
+
 ***
 > ### ```Arañas de cueva, Creepers, Esqueletos, Arañas, Zombies```
 **Moneda de Oro** `x1` `1%` ![Moneda de oro](https://i.ibb.co/sCg13f8/monedaoro.png)
