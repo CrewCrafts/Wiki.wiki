@@ -12,6 +12,11 @@
 
 ***
 
+> ### `Caballero oscuro`
+**Piedra runica Devana** `x1` `20%`
+
+***
+
 > ### `Pez de plata`
 
 + **[Pez de plata Drops](https://github.com/CrewCrafts/Wiki/wiki/Drop-Tables#silverfish)**
