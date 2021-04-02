@@ -13,7 +13,7 @@
 ***
 
 > ### `Caballero oscuro`
-**Piedra runica Devana** `x1` `20%` ![Devana](https://i.ibb.co/K67X63M/Devana-Sangrado-Wither.png)
+![Devana](https://i.ibb.co/K67X63M/Devana-Sangrado-Wither.png) **Piedra runica Devana** `x1` `20%` 
 
 ***
 
