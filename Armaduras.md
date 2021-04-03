@@ -39,3 +39,10 @@
 > Botas de esqueleto ○ puro
 
 > ![Botas de esqueleto crafteo](https://i.ibb.co/KNBBVST/image.png)
+
+***
+
+### Armadura de gladiador
+> Casco de gladiador
+
+> ![casco crafteo](https://i.ibb.co/mvkK1G1/image.png)
