@@ -24,5 +24,18 @@
 ***
 
 ### Armadura de esqueleto ○ puro
+> Casco de esqueleto ○ puro
 
-> Los crafteos de esta armadura se encuentran [aquí](https://github.com/CrewCrafts/Wiki/wiki/Mesa-de-crafteo#armadura-de-esqueleto--puro)
+> ![Casco de esqueleto crafteo](https://i.ibb.co/QNScv9G/image.png)
+***
+> Pechera de esqueleto ○ puro
+
+> ![Pechera de esqueleto crafteo](https://i.ibb.co/pbbVm7R/image.png)
+***
+> Pantalones de esqueleto ○ puro
+
+> ![Pantalones de esqueleto crafteo](https://i.ibb.co/mvBWYfT/image.png)
+***
+> Botas de esqueleto ○ puro
+
+> ![Botas de esqueleto crafteo](https://i.ibb.co/KNBBVST/image.png)
