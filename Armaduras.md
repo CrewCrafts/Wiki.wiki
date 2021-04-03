@@ -45,7 +45,7 @@
 ### Armadura de gladiador
 > Casco de gladiador
 
-> ![casco crafteo](https://i.ibb.co/S6L3H5s/image.png)
+> ![casco crafteo](https://i.ibb.co/b6fKYQW/image.png)
 ***
 > Pechera de gladiador
 
