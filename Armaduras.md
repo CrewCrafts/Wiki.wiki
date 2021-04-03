@@ -1,8 +1,10 @@
 ### Crafteos de armaduras.
 
-`**Lista**`:
+`Lista`:
 > **[Acero ○ Puro](https://github.com/CrewCrafts/Wiki/wiki/Armaduras#armadura-de-acero--puro)**
+
 > **[Esqueleto ○ Puro](https://github.com/CrewCrafts/Wiki/wiki/Armaduras#armadura-de-esqueleto--puro)**
+
 > **[gladiador](https://github.com/CrewCrafts/Wiki/wiki/Armaduras#armadura-de-gladiador)**
 
 
