@@ -45,4 +45,16 @@
 ### Armadura de gladiador
 > Casco de gladiador
 
-> ![casco crafteo](https://i.ibb.co/JmRStNp/image.png)
+> ![casco crafteo](https://i.ibb.co/S6L3H5s/image.png)
+***
+> Pechera de gladiador
+
+> ![pechera crafteo](https://i.ibb.co/mvkK1G1/image.png)
+***
+> Pantalones de gladiador
+
+> ![pantalones crafteo](https://i.ibb.co/GQqrvK5/image.png)
+***
+> Botas de gladiador
+
+> ![botas crafteo](https://i.ibb.co/JmRStNp/image.png)
