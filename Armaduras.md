@@ -45,4 +45,4 @@
 ### Armadura de gladiador
 > Casco de gladiador
 
-> ![casco crafteo](https://i.ibb.co/mvkK1G1/image.png)
+> ![casco crafteo](https://i.ibb.co/JmRStNp/image.png)
