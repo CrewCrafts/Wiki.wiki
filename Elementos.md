@@ -17,7 +17,7 @@ Lista de elementos y su obtención:
 ***
 ### Cuarzo reforzado
 
-> ![Cuarzo reforzado crafteo](> * [Cuarzo reforzado](https://i.ibb.co/bHMVwp4/image.png))
+> ![Cuarzo reforzado crafteo](https://i.ibb.co/bHMVwp4/image.png)
 ***
 
 > * [Lingote de acero](https://github.com/CrewCrafts/Wiki/wiki/Altos-Hornos#Lingote-De-Acero)
