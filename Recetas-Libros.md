@@ -1,5 +1,11 @@
 ### **Aquí encontraras las recetas de los libros encantados.**
 
++ Lista:
+
+> [Reparación](https://github.com/CrewCrafts/Wiki/wiki/Recetas-Libros#reparación)
+
+> [Toque de seda](https://github.com/CrewCrafts/Wiki/wiki/Recetas-Libros#toque-de-seda)
+
 Primero deberás golpear una **mesa de encantamientos** estando agachado *(shift + click izquierdo)*
 
 > Se te abrirá este menú:
