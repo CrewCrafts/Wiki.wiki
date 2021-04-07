@@ -16,7 +16,7 @@ Puedes obtener pociones o items de diversas maneras, algunas de ellas necesitan 
 
 ### • **Poción de resistencia al fuego**
 
-Si rompes un bloque de fuego con una botella vacía en mano tienes `20%` de obtener una **poción de resistencia al fuego**. Aunque esta probabilidad no se cumpla, siempre spawneara un **blaze** de nivel aleatorio.
+Si rompes un bloque de fuego con una botella vacía en mano tienes `20%` de obtener una **poción de resistencia al fuego**. Aunque esta probabilidad no se cumpla, siempre spawneara un **blaze** de nivel aleatorio y la botella se rompera.
 
 > `Nivel de alquimia requerido`: **Humanos:** `VI` | **Elfos:** `VIII` | **Orcos:** `X`
 
