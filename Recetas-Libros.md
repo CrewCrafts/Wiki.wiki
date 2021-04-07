@@ -20,7 +20,7 @@ Allí deberás colocar una esencia de XP del nivel que requiera el encantamiento
 
 > ![slot](https://i.ibb.co/w4mMV5G/image.png)
 
-Aquí deberás colocar las esencias requeridas por el encantamiento, estas tienen que ser en el mismo orden mostrado en las [recetas]().
+Aquí deberás colocar las esencias requeridas por el encantamiento, estas tienen que ser en el mismo orden mostrado en las **[recetas](https://github.com/CrewCrafts/Wiki/wiki/Recetas-Libros#recetas)**.
 
 > ### `Slot para libro`
 
@@ -28,3 +28,18 @@ Aquí deberás colocar las esencias requeridas por el encantamiento, estas tiene
 
 Aquí solo deberás colocar un libro común.
 
+***
+
+> ## **Recetas**
+
+> ### `Reparación`
+
+> ![reparacion](https://i.ibb.co/DznFCXz/image.png)
+
+> `1er slot`: **[Esencia de suerte](https://github.com/CrewCrafts/Wiki/wiki/Esencias-Crafteos#esencia-de-suerte-)**
+
+> `2do slot`: **[Esencia de resistencia](https://github.com/CrewCrafts/Wiki/wiki/Esencias-Crafteos#esencia-de-resistencia-)**
+
+> `3er slot`: **[Esencia de absorción](https://github.com/CrewCrafts/Wiki/wiki/Esencias-Crafteos#esencia-de-absorción-)**
+
+**Se necesita `esencia de XP nivel III`**
