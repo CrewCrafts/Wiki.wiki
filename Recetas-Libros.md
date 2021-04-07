@@ -24,7 +24,7 @@ Aquí deberás colocar las esencias requeridas por el encantamiento, estas tiene
 
 > ### `Slot para libro`
 
-> [slot](https://i.ibb.co/BqMpCG2/image.png)
+> ![slot](https://i.ibb.co/BqMpCG2/image.png)
 
 Aquí solo deberás colocar un libro común.
 
