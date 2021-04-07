@@ -20,4 +20,4 @@ Si rompes un bloque de fuego con una botella vacía en mano tienes `20%` de obte
 
 > `Nivel de alquimia requerido`: **Humanos:** `VI` | **Elfos:** `VIII` | **Orcos:** `X`
 
-> `Enfriamiento`: `60`s
+> **Enfriamiento**: `60`s
