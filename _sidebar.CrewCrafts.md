@@ -20,6 +20,9 @@
 * [Promoción a Oro](https://github.com/CrewCrafts/Wiki/wiki/Promoción-a-Oro)
 * [Promoción a Platino](https://github.com/CrewCrafts/Wiki/wiki/Promoción-a-Platino)
 * [Promoción a Diamante](https://github.com/CrewCrafts/Wiki/wiki/Promoción-a-Diamante)
+> Dunex
+* [Mecanicas Dunex](https://github.com/CrewCrafts/Wiki/wiki/Mecanicas-Dunex)
+* [Drop Tables Dunex](https://github.com/CrewCrafts/Wiki/wiki/Drop-Tables-Dunex)
 
 **Encantamientos**
 * [Esencias](https://github.com/CrewCrafts/Wiki/wiki/Esencias)
