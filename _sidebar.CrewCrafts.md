@@ -27,6 +27,7 @@
 **Encantamientos**
 * [Esencias](https://github.com/CrewCrafts/Wiki/wiki/Esencias)
 * [Crafteo esencias](https://github.com/CrewCrafts/Wiki/wiki/Esencias-Crafteos)
+* [Crafteo libros](https://github.com/CrewCrafts/Wiki/wiki/Recetas-Libros)
 
 **Items especiales**
 
