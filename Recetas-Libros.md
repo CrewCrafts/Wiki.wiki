@@ -43,3 +43,17 @@ Aquí solo deberás colocar un libro común.
 > `3er slot`: **[Esencia de absorción](https://github.com/CrewCrafts/Wiki/wiki/Esencias-Crafteos#esencia-de-absorción-)**
 
 **Se necesita `esencia de XP nivel III`**
+
+***
+
+> ### `Toque de seda`
+
+> ![toque de seda](https://i.ibb.co/qDpQDTH/image.png)
+
+> `1er slot`: **Bloque de lapis lasuli**
+
+> `2do slot`: **[Esencia de seda](https://github.com/CrewCrafts/Wiki/wiki/Esencias-Crafteos#esencia-de-seda-)**
+
+> `3er slot`: **Bloque de lapis lasuli**
+
+**Se necesita `esencia de XP nivel II`**
