@@ -20,6 +20,7 @@
 * [Promoción a Oro](https://github.com/CrewCrafts/Wiki/wiki/Promoción-a-Oro)
 * [Promoción a Platino](https://github.com/CrewCrafts/Wiki/wiki/Promoción-a-Platino)
 * [Promoción a Diamante](https://github.com/CrewCrafts/Wiki/wiki/Promoción-a-Diamante)
+* [Alquimia](https://github.com/CrewCrafts/Wiki/wiki/Alquimia)
 > Dunex
 * [Mecanicas Dunex](https://github.com/CrewCrafts/Wiki/wiki/Mecanicas-Dunex)
 * [Drop Tables Dunex](https://github.com/CrewCrafts/Wiki/wiki/Drop-Tables-Dunex)
