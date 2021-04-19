@@ -21,3 +21,11 @@ Si rompes un bloque de fuego con una botella vacía en mano tienes `20%` de obte
 > `Nivel de alquimia requerido`: **Humanos:** `VI` | **Elfos:** `VIII` | **Orcos:** `X`
 
 > **Enfriamiento**: `60`s
+
+### • **Veneno I**
+
+Si golpeas a una **araña de cueva** con una botella vacía en mano, tienes `30%` de probabilidad de extraer su **veneno**.
+
+> `Nivel de alquimia requerido`: **Todos:** `VIII`
+
+> **Enfriamiento**: `30`s
