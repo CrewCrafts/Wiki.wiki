@@ -7,7 +7,7 @@ Lista de elementos y su obtención:
 
 > ![Mango para espada crafteo](https://i.ibb.co/PtXJBqD/image.png)
 ***
-### Mango para hacha
+### Mango para hacha/pala
 
 > ![Mango para hacha crafteo](https://i.ibb.co/HnCcsJ2/image.png)
 ***
