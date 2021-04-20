@@ -10,6 +10,8 @@
 
 • [Pala de acero ○ Puro](https://github.com/CrewCrafts/Wiki/wiki/Herramientas#pala-de-acero--puro)
 
+• [Pala de esqueleto ○ Puro](https://github.com/CrewCrafts/Wiki/wiki/Herramientas#pala-de-esqueleto--puro)
+
 ***
 
 ### Hacha de acero ○ Puro
