@@ -1,5 +1,15 @@
 ### Aquí encontraras los crafteos de las herramientas personalizadas.
 
+> **Lista**
+
+• [Hacha de acero ○ Puro](https://github.com/CrewCrafts/Wiki/wiki/Herramientas#hacha-de-acero--puro)
+
+• [Hacha de acero ○ Epico](https://github.com/CrewCrafts/Wiki/wiki/Herramientas#hacha-de-acero--epico)
+
+• [Pico de esqueleto ○ Puro]([Hacha de acero ○ Puro](https://github.com/CrewCrafts/Wiki/wiki/Herramientas#pico-de-esqueleto--puro))
+
+• [Pala de acero ○ Puro]([Hacha de acero ○ Puro](https://github.com/CrewCrafts/Wiki/wiki/Herramientas#pala-de-acero--puro))
+
 ***
 
 ### Hacha de acero ○ Puro
