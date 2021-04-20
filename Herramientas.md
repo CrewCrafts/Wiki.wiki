@@ -13,3 +13,7 @@
 ### Pico de Esqueleto ○ Puro
 
 > ![Pico esqueleto ○ puro Crafteo](https://i.ibb.co/YfNSLc0/image.png)
+***
+### Pala de acero ○ Puro
+
+> ![pala crafteo](https://i.ibb.co/cDMyGyf/imagen-2021-04-19-233444.png)
