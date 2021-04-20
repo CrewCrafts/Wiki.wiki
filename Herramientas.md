@@ -6,9 +6,9 @@
 
 • [Hacha de acero ○ Epico](https://github.com/CrewCrafts/Wiki/wiki/Herramientas#hacha-de-acero--epico)
 
-• [Pico de esqueleto ○ Puro]([Hacha de acero ○ Puro](https://github.com/CrewCrafts/Wiki/wiki/Herramientas#pico-de-esqueleto--puro))
+• [Pico de esqueleto ○ Puro](https://github.com/CrewCrafts/Wiki/wiki/Herramientas#pico-de-esqueleto--puro)
 
-• [Pala de acero ○ Puro]([Hacha de acero ○ Puro](https://github.com/CrewCrafts/Wiki/wiki/Herramientas#pala-de-acero--puro))
+• [Pala de acero ○ Puro](https://github.com/CrewCrafts/Wiki/wiki/Herramientas#pala-de-acero--puro)
 
 ***
 
