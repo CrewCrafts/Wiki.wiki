@@ -27,3 +27,7 @@
 ### Pala de acero ○ Puro
 
 > ![pala crafteo](https://i.ibb.co/cDMyGyf/imagen-2021-04-19-233444.png)
+***
+### Pala de esqueleto ○ Puro
+
+> ![pala crafteo](https://i.ibb.co/PtdrnWg/image.png)
