@@ -12,6 +12,8 @@
 
 • [Pala de esqueleto ○ Puro](https://github.com/CrewCrafts/Wiki/wiki/Herramientas#pala-de-esqueleto--puro)
 
+• [Pico de acero ○ Puro](https://github.com/CrewCrafts/Wiki/wiki/Herramientas#pico-de-acero--puro)
+
 ***
 
 ### Hacha de acero ○ Puro
@@ -33,3 +35,7 @@
 ### Pala de esqueleto ○ Puro
 
 > ![pala crafteo](https://i.ibb.co/PtdrnWg/image.png)
+***
+### Pico de acero ○ Puro
+
+> ![Pico de acero crafteo](https://i.ibb.co/fQk2LWC/image.png)
