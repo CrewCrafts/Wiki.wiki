@@ -14,6 +14,10 @@
 
 • [Pico de acero ○ Puro](https://github.com/CrewCrafts/Wiki/wiki/Herramientas#pico-de-acero--puro)
 
+• [Etiqueta](https://github.com/CrewCrafts/Wiki/wiki/Herramientas#etiqueta)
+
+• [Montura](https://github.com/CrewCrafts/Wiki/wiki/Herramientas#montura)
+
 ***
 
 ### Hacha de acero ○ Puro
