@@ -59,6 +59,7 @@
 * [Armaduras](https://github.com/CrewCrafts/Wiki/wiki/Armaduras)
 * [Elementos](https://github.com/CrewCrafts/Wiki/wiki/Elementos)
 * [Armas](https://github.com/CrewCrafts/Wiki/wiki/Armas)
+* [Etiquetas](https://github.com/CrewCrafts/Wiki/wiki/Etiquetas)
 
 **Contenedores**
 * [¿Que son los contenedores?](https://github.com/CrewCrafts/Wiki/wiki/¿Que-son-los-contenedores%3F)
