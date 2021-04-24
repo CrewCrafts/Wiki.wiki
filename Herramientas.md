@@ -39,3 +39,11 @@
 ### Pico de acero ○ Puro
 
 > ![Pico de acero crafteo](https://i.ibb.co/fQk2LWC/image.png)
+***
+### Etiqueta
+
+> ![Etiqueta Crafteo](https://i.ibb.co/gPy7qYj/imagen-2021-04-24-180416.png)
+***
+### Montura
+
+> ![Montura crafteo](https://i.ibb.co/HKMgzwB/image.png)
