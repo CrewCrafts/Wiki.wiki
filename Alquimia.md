@@ -24,8 +24,18 @@ Si rompes un bloque de fuego con una botella vacía en mano tienes `20%` de obte
 
 ### • **Veneno I**
 
-Si golpeas a una **araña de cueva** con una botella vacía en mano, tienes `30%` de probabilidad de extraer su **veneno**.
+Si interactúas con una **araña de cueva** con una botella vacía en mano, tienes `30%` de probabilidad de extraer su **veneno**.
 
 > `Nivel de alquimia requerido`: **Todos:** `VIII`
+
+> **Enfriamiento**: `30`s
+
+### • **Magia**
+
+Si interactúas con un **Enderman** con una botella vacía en mano, tienes `50%` de probabilidad de extraer su **magia**.
+
+Si interactúas con un **Phantom** con una botella vacía en mano, tienes `35%` de probabilidad de extraer su **magia**.
+
+> `Nivel de alquimia requerido`: **Todos:** `X`
 
 > **Enfriamiento**: `30`s
