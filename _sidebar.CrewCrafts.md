@@ -67,6 +67,7 @@
 * [Mesa de crafteo](https://github.com/CrewCrafts/Wiki/wiki/Mesa-de-crafteo)
 * [Altos Hornos](https://github.com/CrewCrafts/Wiki/wiki/Altos-Hornos)
 * [Yunque](https://github.com/CrewCrafts/Wiki/wiki/Yunque)
+* [Conversor](https://github.com/CrewCrafts/Wiki/wiki/Conversor)
 
 **Habilidades**
 * [¿Que son las habilidades?](https://github.com/CrewCrafts/Wiki/wiki/¿Que-son-las-habilidades%3F)
