@@ -16,6 +16,8 @@ Lista de elementos y su obtención:
 
 * [Martillo de netherite](https://github.com/CrewCrafts/Wiki/wiki/Elementos#martillo-de-netherite)
 
+* [Diamante refinado](https://github.com/CrewCrafts/Wiki/wiki/Conversor#diamante-refinado)
+
 ***
 ### Mango para espada
 
