@@ -2,6 +2,18 @@
 
 Lista de elementos y su obtención:
 
+* [Mango para espada](https://github.com/CrewCrafts/Wiki/wiki/Elementos#mango-para-espada)
+
+* [Mango para espada](https://github.com/CrewCrafts/Wiki/wiki/Elementos#mango-de-acero)
+
+* [Mango para espada](https://github.com/CrewCrafts/Wiki/wiki/Elementos#martillo-de-hierro)
+
+* [Mango para espada](https://github.com/CrewCrafts/Wiki/wiki/Elementos#cuarzo-reforzado)
+
+* [Mango para espada](https://github.com/CrewCrafts/Wiki/wiki/Elementos#lingote-de-acero)
+
+* [Mango para espada](https://github.com/CrewCrafts/Wiki/wiki/Elementos#hueso-reforzado)
+
 ***
 ### Mango para espada
 
