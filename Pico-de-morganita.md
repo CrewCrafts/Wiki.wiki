@@ -1,0 +1,1 @@
+## Pico de morganita ![pico de morganita](https://i.ibb.co/Jy2m0V3/pico6.png)
