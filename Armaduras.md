@@ -67,3 +67,30 @@
 > Botas de gladiador
 
 > ![botas crafteo](https://i.ibb.co/JmRStNp/image.png)
+
+***
+
+### Armadura de diamante reforzado
+> Casco de diamante reforzado
+
+> ![casco crafteo](https://i.ibb.co/cvbrgbT/image.png)
+
+> El crafteo de este pico requiere de un **[martillo de netherite](https://github.com/CrewCrafts/Wiki/wiki/Elementos#martillo-de-netherite)**
+***
+> Pechera de diamante reforzado
+
+> ![Pechera crafteo](https://i.ibb.co/Ks3HhBg/image.png)
+
+> El crafteo de este pico requiere de un **[martillo de netherite](https://github.com/CrewCrafts/Wiki/wiki/Elementos#martillo-de-netherite)**
+***
+> Pantalones de diamante reforzado
+
+> ![pantalones crafteo](https://i.ibb.co/LvMbLGB/image.png)
+
+> El crafteo de este pico requiere de un **[martillo de netherite](https://github.com/CrewCrafts/Wiki/wiki/Elementos#martillo-de-netherite)**
+***
+> Botas de diamante reforzado
+
+> ![botas crafteo](https://i.ibb.co/rQCcwnd/image.png)
+
+> El crafteo de este pico requiere de un **[martillo de netherite](https://github.com/CrewCrafts/Wiki/wiki/Elementos#martillo-de-netherite)**
