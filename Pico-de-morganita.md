@@ -2,7 +2,7 @@
 
 ### `Especificaciones`
 
-> **`Durabilidad`**: `1115`
+> **`Durabilidad`**: **1115**
 
 > **`Velocidad de minado`**: **equivalente al pico de netherite**
 
