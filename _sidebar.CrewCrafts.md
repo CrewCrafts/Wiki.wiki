@@ -41,6 +41,7 @@
 
 > Picos
 > * [Hueso](https://github.com/CrewCrafts/Wiki/wiki/Pico-de-Hueso)
+> * [Morganita](https://github.com/CrewCrafts/Wiki/wiki/Pico-de-morganita)
 
 > Hachas
 > * [Acero](https://github.com/CrewCrafts/Wiki/wiki/Hacha-de-Acero)
