@@ -4,15 +4,17 @@ Lista de elementos y su obtención:
 
 * [Mango para espada](https://github.com/CrewCrafts/Wiki/wiki/Elementos#mango-para-espada)
 
-* [Mango para espada](https://github.com/CrewCrafts/Wiki/wiki/Elementos#mango-de-acero)
+* [Mango de acero](https://github.com/CrewCrafts/Wiki/wiki/Elementos#mango-de-acero)
 
-* [Mango para espada](https://github.com/CrewCrafts/Wiki/wiki/Elementos#martillo-de-hierro)
+* [Martillo de hierro](https://github.com/CrewCrafts/Wiki/wiki/Elementos#martillo-de-hierro)
 
-* [Mango para espada](https://github.com/CrewCrafts/Wiki/wiki/Elementos#cuarzo-reforzado)
+* [Cuarzo reforzado](https://github.com/CrewCrafts/Wiki/wiki/Elementos#cuarzo-reforzado)
 
-* [Mango para espada](https://github.com/CrewCrafts/Wiki/wiki/Elementos#lingote-de-acero)
+* [Lingote de acero](https://github.com/CrewCrafts/Wiki/wiki/Elementos#lingote-de-acero)
 
-* [Mango para espada](https://github.com/CrewCrafts/Wiki/wiki/Elementos#hueso-reforzado)
+* [Hueso reforzado](https://github.com/CrewCrafts/Wiki/wiki/Elementos#hueso-reforzado)
+
+* [Martillo de netherite](https://github.com/CrewCrafts/Wiki/wiki/Elementos#martillo-de-netherite)
 
 ***
 ### Mango para espada
@@ -36,3 +38,7 @@ Lista de elementos y su obtención:
 ***
 
 > * [Hueso reforzado](https://github.com/CrewCrafts/Wiki/wiki/Yunque#Hueso-Reforzado)
+***
+### Martillo de netherite
+
+> ![Martillo de netherite](https://i.ibb.co/CwntYkj/imagen-2021-04-30-152722.png)
