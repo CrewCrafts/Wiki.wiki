@@ -20,4 +20,11 @@ El conversor es un contenedor con **4** `slots` para colocar items.
 
 > ![crafteo](https://i.ibb.co/SsJDT5N/image.png)
 
-**Deberás llenar los `2` slots para `morganitas` y el slot para `cuarzo reforzado`**
+**Deberás llenar los `2` slots para `morganitas` y el slot para `cuarzo reforzado`**.
+***
+
+### Lingote de Mithril
+
+> ![crafteo](https://i.ibb.co/ScbKzXv/image.png)
+
+**Deberás llenar los `2` slots para `morganitas` y el slot para `cuarzo reforzado`**.
