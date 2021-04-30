@@ -19,3 +19,5 @@ El conversor es un contenedor con **4** `slots` para colocar items.
 ### Diamante refinado
 
 > ![crafteo](https://i.ibb.co/SsJDT5N/image.png)
+
+**Deberás llenar los `2` slots para `morganitas` y el slot para `cuarzo reforzado`**
