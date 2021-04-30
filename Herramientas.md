@@ -18,6 +18,8 @@
 
 • [Montura](https://github.com/CrewCrafts/Wiki/wiki/Herramientas#montura)
 
+• [Montura](https://github.com/CrewCrafts/Wiki/wiki/Herramientas#pico-de-morganita)
+
 ***
 
 ### Hacha de acero ○ Puro
@@ -51,3 +53,9 @@
 ### Montura
 
 > ![Montura crafteo](https://i.ibb.co/HKMgzwB/image.png)
+***
+### Pico de morganita
+
+> ![Pico crafteo](https://i.ibb.co/GxBb0N9/imagen-2021-04-30-153230.png)
+
+> El crafteo de este pico requiere de un **[martillo de netherite](https://github.com/CrewCrafts/Wiki/wiki/Elementos#martillo-de-netherite)**
