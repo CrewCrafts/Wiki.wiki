@@ -1,1 +1,1 @@
-## Pico de morganita ![pico de morganita](https://i.ibb.co/Jy2m0V3/pico6.png)
+## ![pico de morganita](https://i.ibb.co/Jy2m0V3/pico6.png) Pico de morganita 
