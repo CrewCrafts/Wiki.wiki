@@ -24,8 +24,8 @@ El **pico de morganita** tiene varias cualidades que lo hacen especial.
 
 > • Al minar un **piedra negra dorada** *(gilded_blackstone)* tendrás `70%` de probabilidad de drop un **lingote de oro**, pero si este porcentaje no se cumple este te dropeara una **piedra negra**
 
-
-### **Crafteo**: https://github.com/CrewCrafts/Wiki/wiki/Herramientas#pico-de-morganita
-
 > • Al minar un **mineral de redstone** tendrás `50%` de probabilidad de drop un **bloque de redstone**.
+
+
+### **Crafteo**: [Click aquí](https://github.com/CrewCrafts/Wiki/wiki/Herramientas#pico-de-morganita)
 
