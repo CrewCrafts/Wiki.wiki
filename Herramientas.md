@@ -18,7 +18,7 @@
 
 • [Montura](https://github.com/CrewCrafts/Wiki/wiki/Herramientas#montura)
 
-• [Montura](https://github.com/CrewCrafts/Wiki/wiki/Herramientas#pico-de-morganita)
+• [Pico de morganita](https://github.com/CrewCrafts/Wiki/wiki/Herramientas#pico-de-morganita)
 
 ***
 
