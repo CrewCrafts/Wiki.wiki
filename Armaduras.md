@@ -5,7 +5,9 @@
 
 > **[Esqueleto ○ Puro](https://github.com/CrewCrafts/Wiki/wiki/Armaduras#armadura-de-esqueleto--puro)**
 
-> **[gladiador](https://github.com/CrewCrafts/Wiki/wiki/Armaduras#armadura-de-gladiador)**
+> **[Gladiador](https://github.com/CrewCrafts/Wiki/wiki/Armaduras#armadura-de-gladiador)**
+
+> **[Diamante reforzado](https://github.com/CrewCrafts/Wiki/wiki/Armaduras#armadura-de-diamante-reforzado)
 
 
 
