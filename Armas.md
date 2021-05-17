@@ -15,3 +15,7 @@
 > ![Espada de morganita](https://i.ibb.co/vzLrnWK/image.png)
 
 > Necesita martillo de netherite.
+***
+### Espada de Mitrhil
+
+> ![Espada](https://i.ibb.co/R67TMDb/image.png)
