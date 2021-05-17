@@ -22,37 +22,37 @@ La **espada de morganita** tiene varias cualidades que lo hacen especial.
 
  ○ **Al matar un esqueleto wither:**
 
-• **Rosa de Wither** `25%`
+• Rosa de Wither `25%`
 
-• **Diamante/s** `5-10%` `x1-2`
+• Diamante/s `5-10%` `x1-2`
 
  ○ **Al matar un Enderman:**
 
-• **Magia pura** `20%`
+• Magia pura `20%`
 
-• **Ojo de Enderman** `10%`
+• Ojo de Enderman `10%`
 
-• **Piedra runica Stribog** `8%`
+• Piedra runica Stribog `8%`
 
  ○ **Al matar un Strider:**
 
-• **Crema de magma** `20-30%` `x1-2`
+• Crema de magma `20-30%` `x1-2`
 
-• **Trozo de netherite** `5%` `x1`
+• Trozo de netherite `5%` `x1`
 
  ○ **Al matar un Blaze:**
 
-• **Polvo de Blaze** `20-30%` `x2-3`
+• Polvo de Blaze `20-30%` `x2-3`
 
  ○ **Al matar una Endermite:**
 
-• **Perla de ender** `40%`
+• Perla de ender `40%`
 
-• **Magia pura** `35%`
+• Magia pura `35%`
 
  ○ **Al matar un Zombie:**
 
-• **Cuero** `x1-3`
+• Cuero `x1-3`
 
 ### **Crafteo**: [Click aquí](https://github.com/CrewCrafts/Wiki/wiki/Armas#espada-de-morganita)
 
