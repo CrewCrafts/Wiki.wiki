@@ -20,6 +20,10 @@ Lista de elementos y su obtención:
 
 * [Lingote de morganita](https://github.com/CrewCrafts/Wiki/wiki/Elementos#lingote-de-morganita)
 
+* [Diamante refinado](https://github.com/CrewCrafts/Wiki/wiki/Conversor#diamante-refinado)
+
+* [Lingote de Mithril](https://github.com/CrewCrafts/Wiki/wiki/Conversor#lingote-de-mithril)
+
 ***
 ### Mango para espada
 
