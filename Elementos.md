@@ -18,6 +18,8 @@ Lista de elementos y su obtención:
 
 * [Diamante refinado](https://github.com/CrewCrafts/Wiki/wiki/Conversor#diamante-refinado)
 
+* [Lingote de morganita](https://github.com/CrewCrafts/Wiki/wiki/Elementos#lingote-de-morganita)
+
 ***
 ### Mango para espada
 
