@@ -9,3 +9,9 @@
 ### Espada de acero ○ Epico
 
 > ![Espada acero ○ Epico Crafteo](https://i.ibb.co/hDQnZ5H/image.png)
+***
+### Espada de morganita
+
+> ![Espada de morganita](https://i.ibb.co/vzLrnWK/image.png)
+
+> Necesita martillo de netherite
