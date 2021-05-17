@@ -7,7 +7,7 @@
 
 > **[Gladiador](https://github.com/CrewCrafts/Wiki/wiki/Armaduras#armadura-de-gladiador)**
 
-> **[Diamante reforzado](https://github.com/CrewCrafts/Wiki/wiki/Armaduras#armadura-de-diamante-reforzado)
+> **[Diamante reforzado](https://github.com/CrewCrafts/Wiki/wiki/Armaduras#armadura-de-diamante-reforzado)**
 
 
 
