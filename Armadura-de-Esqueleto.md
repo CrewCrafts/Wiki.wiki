@@ -1,1 +1,1 @@
-*Proximamente* [Crafteo armadura de esqueleto ○ puro](https://github.com/CrewCrafts/Wiki/wiki/Mesa-de-crafteo#armadura-de-esqueleto--puro)
+*Proximamente* [Crafteo armadura de esqueleto ○ puro](https://github.com/CrewCrafts/Wiki/wiki/Armaduras#armadura-de-esqueleto--puro)
