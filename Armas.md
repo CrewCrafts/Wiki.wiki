@@ -14,4 +14,4 @@
 
 > ![Espada de morganita](https://i.ibb.co/vzLrnWK/image.png)
 
-> Necesita martillo de netherite
+> Necesita martillo de netherite.
