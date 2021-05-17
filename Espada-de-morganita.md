@@ -34,10 +34,25 @@ La **espada de morganita** tiene varias cualidades que lo hacen especial.
 
 • **Piedra runica Stribog** `8%`
 
-> • Al minar un **piedra negra dorada** *(gilded_blackstone)* tendrás `70%` de probabilidad de drop un **lingote de oro**, pero si este porcentaje no se cumple este te dropeara una **piedra negra**
+> • Al matar un **Strider**:
 
-> • Al minar un **mineral de redstone** tendrás `50%` de probabilidad de drop un **bloque de redstone**.
+• **Crema de magma** `20-30%` `x1-2`
 
+• **Trozo de netherite** `5%` `x1`
 
-### **Crafteo**: [Click aquí](https://github.com/CrewCrafts/Wiki/wiki/Herramientas#pico-de-morganita)
+> • Al matar un **Blaze**:
+
+• **Polvo de Blaze** `20-30%` `x2-3`
+
+> • Al matar una **Endermite**:
+
+• **Perla de ender** `40%`
+
+• **Magia pura** `35%`
+
+> Al matar un **Zombie**:
+
+• **Cuero** `x1-3`
+
+### **Crafteo**: [Click aquí](https://github.com/CrewCrafts/Wiki/wiki/Armas#espada-de-morganita)
 
