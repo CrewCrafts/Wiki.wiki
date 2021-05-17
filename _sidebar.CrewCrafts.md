@@ -38,6 +38,7 @@
 
 > Espadas
 > * [Acero](https://github.com/CrewCrafts/Wiki/wiki/Espada-de-Acero) 
+> * [Morganita](https://github.com/CrewCrafts/Wiki/wiki/Espada-de-morganita)
 
 > Picos
 > * [Hueso](https://github.com/CrewCrafts/Wiki/wiki/Pico-de-Hueso)
