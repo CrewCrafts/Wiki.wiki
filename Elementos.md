@@ -51,3 +51,9 @@ Lista de elementos y su obtención:
 > ![Lingote](https://i.ibb.co/C2G3M8F/image.png)
 
 > Necesita martillo de netherite
+***
+
+> * [Diamante refinado](https://github.com/CrewCrafts/Wiki/wiki/Conversor#diamante-refinado)
+***
+
+> * [Lingote de Mithril](https://github.com/CrewCrafts/Wiki/wiki/Conversor#lingote-de-mithril)
