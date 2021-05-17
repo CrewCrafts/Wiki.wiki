@@ -44,3 +44,8 @@ Lista de elementos y su obtención:
 ### Martillo de netherite
 
 > ![Martillo de netherite](https://i.ibb.co/CwntYkj/imagen-2021-04-30-152722.png)
+### Lingote de morganita
+
+> ![Lingote](https://i.ibb.co/C2G3M8F/image.png)
+
+> Necesita martillo de netherite
