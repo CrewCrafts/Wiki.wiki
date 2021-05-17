@@ -20,13 +20,13 @@
 
 La **espada de morganita** tiene varias cualidades que lo hacen especial.
 
-> ○ __Al matar un esqueleto wither__:
+** ○ Al matar un esqueleto wither:**
 
 • **Rosa de Wither** `25%`
 
 • **Diamante/s** `5-10%` `x1-2`
 
-> ○ **__Al matar un Enderman__**`:
+** ○ Al matar un Enderman:**
 
 • **Magia pura** `20%`
 
@@ -34,23 +34,23 @@ La **espada de morganita** tiene varias cualidades que lo hacen especial.
 
 • **Piedra runica Stribog** `8%`
 
-> ○ **__Al matar un Strider__**`:
+** ○ Al matar un Strider:**
 
 • **Crema de magma** `20-30%` `x1-2`
 
 • **Trozo de netherite** `5%` `x1`
 
-> ○ **__Al matar un Blaze__**:
+** ○ Al matar un Blaze:**
 
 • **Polvo de Blaze** `20-30%` `x2-3`
 
-> ○ **__Al matar una Endermite__**`:
+** ○ Al matar una Endermite:**
 
 • **Perla de ender** `40%`
 
 • **Magia pura** `35%`
 
-> ○ **__Al matar un Zombie__**`:
+** ○ Al matar un Zombie:**
 
 • **Cuero** `x1-3`
 
