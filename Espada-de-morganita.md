@@ -20,7 +20,7 @@
 
 La **espada de morganita** tiene varias cualidades que lo hacen especial.
 
-> ○ **__Al matar un esqueleto wither__**:
+> ○ __Al matar un esqueleto wither__:
 
 • **Rosa de Wither** `25%`
 
