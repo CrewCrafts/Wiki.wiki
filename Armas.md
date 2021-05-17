@@ -16,6 +16,6 @@
 
 > Necesita martillo de netherite.
 ***
-### Espada de Mitrhil
+### Espada de Mithril
 
 > ![Espada](https://i.ibb.co/R67TMDb/image.png)
