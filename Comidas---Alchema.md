@@ -20,10 +20,11 @@
 
 • **Melón**
 
+***
 
 ### **__Caldo de champiñones__**
 
-** Ingredientes: **
+** Ingredientes:**
 
 ➤  __Cuenco__ ▸ Cantidad:  `x1`
 
@@ -46,7 +47,7 @@
 ### **__Estofado de conejo café__**
 
 
-** Ingredientes: **
+** Ingredientes:**
 
 ➤  __Cuenco__  ▸Cantidad: `x1`
 
@@ -60,7 +61,7 @@
 
 ### **__Estofado de conejo rojo__**
 
-** Ingredientes: **
+** Ingredientes:**
 
 ➤  __Cuenco__  ▸Cantidad: `x1`
 
@@ -74,7 +75,7 @@
 
 ### **__Trigo__**
 
-** Ingredientes: **
+** Ingredientes:**
 
 ➤  __Semillas de trigo__  ▸Cantidad: `x1`
 
@@ -84,7 +85,7 @@
 
 ### **__Raíz de remolacha__**
 
-** Ingredientes: **
+** Ingredientes:**
 
 ➤  __Semillas de remolacha__  ▸Cantidad: `x1`
 
@@ -94,7 +95,7 @@
 
 ### **__Sopa de remolacha__**
 
-** Ingredientes: **
+** Ingredientes:**
 
 ➤  __Cuenco__  ▸Cantidad: `x1`
 
@@ -104,7 +105,7 @@
 
 ### **__Panal__** ▸ `x4`
 
-** Ingredientes: **
+** Ingredientes:**
 
 ➤  __Botella de miel__  ▸Cantidad: `x1`
 
@@ -114,7 +115,7 @@
 
 ### **__Melón__** 
 
-** Ingredientes: **
+** Ingredientes:**
 
 ➤  __Semillas de melón__  ▸Cantidad: `x1`
 
