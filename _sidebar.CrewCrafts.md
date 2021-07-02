@@ -24,6 +24,10 @@
 > Dunex
 * [Mecanicas Dunex](https://github.com/CrewCrafts/Wiki/wiki/Mecanicas-Dunex)
 * [Drop Tables Dunex](https://github.com/CrewCrafts/Wiki/wiki/Drop-Tables-Dunex)
+> Alchema
+* [¿Qué Es?](https://github.com/CrewCrafts/Wiki/wiki/¿Qué-es%3F)
+> **Recetas**
+> • [Comidas](https://github.com/CrewCrafts/Wiki/wiki/Comidas---Alchema)
 
 **Encantamientos**
 * [Esencias](https://github.com/CrewCrafts/Wiki/wiki/Esencias)
