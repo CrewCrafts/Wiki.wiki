@@ -36,7 +36,7 @@
 
 ### **__Calabaza__**
 
-**Ingredientes: **
+**Ingredientes:**
 
 ➤  __Semillas de calabaza__  ▸ Cantidad: `x1`
 
