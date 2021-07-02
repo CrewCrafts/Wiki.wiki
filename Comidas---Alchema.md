@@ -2,11 +2,11 @@
 
 ○ __Recetas__:
 
-• **Caldo de champiñones**
+• [**Caldo de champiñones**](https://github.com/CrewCrafts/Wiki/wiki/Comidas---Alchema#caldo-de-champiñones)
 
 • **Calabaza**
 
-• **Estofado de conejo café**
+• **Estofado de conejo café**(https://github.com/CrewCrafts/Wiki/wiki/Comidas---Alchema#estofado-de-conejo-cafe)
 
 • **Estofado de conejo rojo**
 
