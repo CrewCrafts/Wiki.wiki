@@ -4,27 +4,27 @@
 
 • [**Caldo de champiñones**](https://github.com/CrewCrafts/Wiki/wiki/Comidas---Alchema#caldo-de-champiñones)
 
-• **Calabaza**
+• [**Calabaza**](https://github.com/CrewCrafts/Wiki/wiki/Comidas---Alchema#calabaza)
 
-• **Estofado de conejo café**(https://github.com/CrewCrafts/Wiki/wiki/Comidas---Alchema#estofado-de-conejo-cafe)
+• [**Estofado de conejo café**](https://github.com/CrewCrafts/Wiki/wiki/Comidas---Alchema#estofado-de-conejo-café)
 
-• **Estofado de conejo rojo**
+• [**Estofado de conejo rojo**](https://github.com/CrewCrafts/Wiki/wiki/Comidas---Alchema#estofado-de-conejo-rojo)
 
-• **Trigo**
+• [**Trigo**](https://github.com/CrewCrafts/Wiki/wiki/Comidas---Alchema#trigo)
 
-• **Raíz de remolacha**
+• [**Raíz de remolacha**](https://github.com/CrewCrafts/Wiki/wiki/Comidas---Alchema#raíz-de-remolacha)
 
-• **Sopa de remolacha**
+• [**Sopa de remolacha**](https://github.com/CrewCrafts/Wiki/wiki/Comidas---Alchema#sopa-de-remolacha)
 
-• **Panal**
+• [**Panal**](https://github.com/CrewCrafts/Wiki/wiki/Comidas---Alchema#panal)
 
-• **Melón**
+• [**Melón**](https://github.com/CrewCrafts/Wiki/wiki/Comidas---Alchema#melón)
 
 ***
 
 ### **__Caldo de champiñones__**
 
-** Ingredientes:**
+**Ingredientes:**
 
 ➤  __Cuenco__ ▸ Cantidad:  `x1`
 
@@ -36,7 +36,7 @@
 
 ### **__Calabaza__**
 
-** Ingredientes: **
+**Ingredientes: **
 
 ➤  __Semillas de calabaza__  ▸ Cantidad: `x1`
 
@@ -47,7 +47,7 @@
 ### **__Estofado de conejo café__**
 
 
-** Ingredientes:**
+**Ingredientes:**
 
 ➤  __Cuenco__  ▸Cantidad: `x1`
 
@@ -61,7 +61,7 @@
 
 ### **__Estofado de conejo rojo__**
 
-** Ingredientes:**
+**Ingredientes:**
 
 ➤  __Cuenco__  ▸Cantidad: `x1`
 
@@ -75,7 +75,7 @@
 
 ### **__Trigo__**
 
-** Ingredientes:**
+**Ingredientes:**
 
 ➤  __Semillas de trigo__  ▸Cantidad: `x1`
 
@@ -85,7 +85,7 @@
 
 ### **__Raíz de remolacha__**
 
-** Ingredientes:**
+**Ingredientes:**
 
 ➤  __Semillas de remolacha__  ▸Cantidad: `x1`
 
@@ -95,7 +95,7 @@
 
 ### **__Sopa de remolacha__**
 
-** Ingredientes:**
+**Ingredientes:**
 
 ➤  __Cuenco__  ▸Cantidad: `x1`
 
@@ -105,7 +105,7 @@
 
 ### **__Panal__** ▸ `x4`
 
-** Ingredientes:**
+**Ingredientes:**
 
 ➤  __Botella de miel__  ▸Cantidad: `x1`
 
@@ -115,7 +115,7 @@
 
 ### **__Melón__** 
 
-** Ingredientes:**
+**Ingredientes:**
 
 ➤  __Semillas de melón__  ▸Cantidad: `x1`
 
